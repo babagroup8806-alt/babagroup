@@ -1,28 +1,26 @@
 @import "tailwindcss";
 
 /* --------------------------------------------------------------
-   Baba Constructions and Developers — design system (proposed)
-   Brand colours were not supplied, so this is a suggested palette:
-   deep charcoal/ink (trust, solidity) + construction-safety orange
-   (CTA). Replace the hex values in @theme to match your brand.
+   Baba Group palette inspired by the supplied charcoal-and-amber
+   reference page and the supplied logo.
 -------------------------------------------------------------- */
 
 @theme {
-  --color-background: #ffffff;
-  --color-foreground: #0f172a;
+  --color-background: #f5f3ef;
+  --color-foreground: #333333;
 
-  --color-muted: #64748b;
-  --color-muted-foreground: #94a3b8;
+  --color-muted: #66717a;
+  --color-muted-foreground: #7a838b;
 
-  --color-border: #e2e8f0;
-  --color-border-hover: #cbd5e1;
+  --color-border: #e3dfd8;
+  --color-border-hover: #cfc8bd;
 
-  --color-primary: #0f172a;      /* ink / deep charcoal */
-  --color-primary-hover: #1e293b;
+  --color-primary: #1f2933;
+  --color-primary-hover: #37424d;
   --color-primary-foreground: #ffffff;
 
-  --color-accent: #ea580c;       /* construction-safety orange */
-  --color-accent-hover: #c2410c;
+  --color-accent: #e08a1e;
+  --color-accent-hover: #c87512;
   --color-accent-foreground: #ffffff;
 
   --color-success: #15803d;
@@ -33,7 +31,7 @@
     "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --font-heading: var(--font-sans);
 
-  --radius: 0.625rem;
+  --radius: 0.375rem;
 
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
@@ -55,8 +53,8 @@
   --color-primary-hover: #e2e8f0;
   --color-primary-foreground: #0f172a;
 
-  --color-accent: #ea580c;
-  --color-accent-hover: #fb923c;
+  --color-accent: #e08a1e;
+  --color-accent-hover: #f0a33d;
   --color-accent-foreground: #ffffff;
 
   --color-success: #34d399;

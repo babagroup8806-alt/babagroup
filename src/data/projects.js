@@ -1,5 +1,5 @@
 import babaHolding from '../assets/brand/baba-holding.jpeg'
-import { portfolioPhotos } from './portfolioPhotos'
+import { completedProjectPhotos, portfolioPhotos } from './portfolioPhotos'
 
 export const projects = [
   {
@@ -18,6 +18,19 @@ export const projects = [
       caption: 'Premium row-house development launch',
       fit: 'contain',
     }],
+    beforeAfter: null,
+  },
+  {
+    id: 'completed-residential-homes',
+    name: 'Completed Homes & Client Handovers',
+    type: 'Residential',
+    status: 'Completed',
+    location: 'Selected Baba Group work',
+    area: 'Residential homes',
+    duration: 'Completed projects',
+    description:
+      'Photos of completed residential homes and client handovers shared by Baba Group.',
+    images: completedProjectPhotos,
     beforeAfter: null,
   },
   {

@@ -10,9 +10,9 @@ import projectLaunch from '../../assets/brand/baba-holding.jpeg'
 import { portfolioPhotos } from '../../data/portfolioPhotos'
 
 const capabilities = [
-  { title: 'Residential construction', text: 'From independent homes to renovations and extensions.', icon: FaHome },
-  { title: 'Commercial spaces', text: 'Practical, durable spaces planned for business needs.', icon: FaDraftingCompass },
-  { title: 'Renovation & interiors', text: 'Thoughtful upgrades for existing homes and workplaces.', icon: FaTools },
+  { title: 'Residential construction', text: 'From independent homes to renovations and extensions.', icon: FaHome, to: '/services/new-construction' },
+  { title: 'Commercial spaces', text: 'Practical, durable spaces planned for business needs.', icon: FaDraftingCompass, to: '/services/new-construction' },
+  { title: 'Renovation & interiors', text: 'Thoughtful upgrades for existing homes and workplaces.', icon: FaTools, to: '/services' },
 ]
 
 export function FeaturedProjects() {
@@ -41,7 +41,9 @@ export function FeaturedProjects() {
                 whileHover={{ scale: 1.025 }}
                 transition={{ duration: 0.5 }}
                 src={projectLaunch}
-                alt="Baba Group premium row houses"
+                alt="Launch artwork for Baba Group Premium Row Houses"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-contain"
               />
             </div>
@@ -51,7 +53,7 @@ export function FeaturedProjects() {
               <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
                 Modern row houses in Paithan MIDC with practical planning and complete community infrastructure.
               </p>
-              <Link to="/projects" className="mt-5 inline-flex w-fit text-sm font-semibold text-[var(--color-accent)] hover:underline">
+              <Link to="/projects/baba-group-premium-row-houses" className="mt-5 inline-flex w-fit text-sm font-semibold text-[var(--color-accent)] hover:underline">
                 View development →
               </Link>
             </div>
@@ -59,14 +61,14 @@ export function FeaturedProjects() {
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {capabilities.map(({ title, text, icon: Icon }) => (
+          {capabilities.map(({ title, text, icon: Icon, to }) => (
             <article key={title} className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)] p-6">
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-accent)]/10 text-[var(--color-accent)]">
                 <Icon size={22} />
               </div>
               <h3 className="text-lg font-semibold text-[var(--color-foreground)]">{title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--color-muted)]">{text}</p>
-              <Link to="/services" className="mt-5 inline-flex text-sm font-semibold text-[var(--color-accent)] hover:underline">
+              <Link to={to} className="mt-5 inline-flex text-sm font-semibold text-[var(--color-accent)] hover:underline">
                 Explore services →
               </Link>
             </article>
@@ -79,7 +81,7 @@ export function FeaturedProjects() {
               <h3 className="text-2xl font-bold text-[var(--color-foreground)]">From construction to handover</h3>
               <p className="mt-1 text-sm text-[var(--color-muted)]">A look at the homes and moments shared by Baba Group.</p>
             </div>
-            <Link to="/projects" className="text-sm font-semibold text-[var(--color-accent)] hover:underline">
+            <Link to="/projects/residential-construction-and-handover" className="text-sm font-semibold text-[var(--color-accent)] hover:underline">
               View all photos →
             </Link>
           </div>
@@ -100,7 +102,7 @@ export function FeaturedProjects() {
 
         <div className="mt-12 text-center">
           <WhatsAppButton
-            context="featured projects enquiry"
+            context="Baba Group Premium Row Houses project enquiry"
             label="Ask about this development on WhatsApp"
             variant="outline"
             size="lg"

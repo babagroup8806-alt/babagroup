@@ -26,7 +26,7 @@ export const faqs = [
   {
     q: "Are you registered (RERA / GST)?",
     a:
-      "Please confirm the latest registration and licence details with our team before signing an agreement.",
+      "BABA CONSTRUCTION's GSTIN is 27FTMPS8867K1ZD. Contact our team for RERA details relevant to a specific project.",
   },
   {
     q: "Can I see photos of your past work?",

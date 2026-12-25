@@ -108,6 +108,19 @@ export default function Projects() {
 }
 
 function Gallery({ projects }) {
+  if (projects.length === 0) {
+    return (
+      <div className="rounded-xl border border-[var(--color-border)] px-6 py-12 text-center">
+        <h2 className="font-semibold text-[var(--color-foreground)]">
+          No projects match these filters
+        </h2>
+        <p className="mt-2 text-sm text-[var(--color-muted)]">
+          Try a different project type or status.
+        </p>
+      </div>
+    )
+  }
+
   return (
     <div className="grid md:grid-cols-3 gap-6">
       {projects.map((project) => (

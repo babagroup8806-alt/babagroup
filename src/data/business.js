@@ -1,13 +1,14 @@
 import babaLogo from '../assets/brand/baba-logo.jpeg'
 
 /* ------------------------------------------------------------------
-   Baba Constructions and Developers — business information
+   BABA CONSTRUCTION — business information
    Fields marked [PLACEHOLDER] were not supplied and should be
    replaced with real values before launch.
 ------------------------------------------------------------------ */
 
 export const business = {
-  name: "Baba Constructions and Developers",
+  name: "BABA CONSTRUCTION",
+  legalName: "Nasiroddin Dadamiya Sayyed",
   description: "Residential and commercial contractor",
   tagline:
     "Building homes and commercial spaces you can trust — from the ground up.",
@@ -16,7 +17,7 @@ export const business = {
   whatsapp: "918806206695",
   whatsappDisplay: "8806206695",
   phone: "8806206695",
-  email: "babaconstructioncivil@gmail.com",
+  email: "babagroup8806@gmail.com",
   address:
     "Balaji Complex, Above VM gym, Paithan MIDC, Chh. Sambhajinagar - 431148",
   addressLine1: "Balaji Complex, Above VM gym",
@@ -34,16 +35,22 @@ export const business = {
   ],
   // Target clients
   targetClients: ["Homeowners", "Developers", "Businesses"],
+  stats: [
+    { number: "15+", label: "Years Experience" },
+    { number: "120+", label: "Projects Completed" },
+    { number: "80+", label: "Happy Clients" },
+    { number: "25", label: "Team Members" },
+  ],
   // Registrations / licences — not supplied, mark as placeholder
   yearsInBusiness: "[PLACEHOLDER] Years in business",
   registrations: "[PLACEHOLDER] Registrations",
-  gst: "[PLACEHOLDER] GST",
+  gst: "27FTMPS8867K1ZD",
   rera: "[PLACEHOLDER] RERA",
   // Domain — not confirmed; "babagroup.com or default subdomain"
   domain: "[PLACEHOLDER] babagroup.com or default subdomain",
   // Logo / photos / testimonials — not yet available
   logo: babaLogo,
-  logoAlt: "Baba Constructions and Developers logo",
+  logoAlt: "BABA CONSTRUCTION logo",
 }
 
 // Default message sent when a visitor starts a WhatsApp chat

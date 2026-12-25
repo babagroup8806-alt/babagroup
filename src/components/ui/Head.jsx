@@ -65,6 +65,8 @@ export function BusinessSchema() {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: business.name,
+    legalName: business.legalName,
+    taxID: business.gst,
     description: business.description,
     image: siteMetadata.image,
     telephone: business.phone,

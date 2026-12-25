@@ -13,7 +13,7 @@ export default function About() {
     <>
       <Head
         title="About Us"
-        description="Learn about Baba Constructions and Developers, a residential and commercial contractor."
+        description={`Learn about ${business.name}, a residential and commercial contractor.`}
         path="/about"
       />
       <BusinessSchema />

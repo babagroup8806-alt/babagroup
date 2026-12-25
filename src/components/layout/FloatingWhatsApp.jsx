@@ -3,6 +3,7 @@
 ------------------------------------------------------------------ */
 
 import { WhatsAppButton } from '../ui/WhatsAppButton'
+import { business } from '../../data/business'
 export function FloatingWhatsApp({ context = '' }) {
   return (
     <WhatsAppButton
@@ -12,7 +13,7 @@ export function FloatingWhatsApp({ context = '' }) {
       size="lg"
       icon
       className="fixed bottom-6 right-6 z-50 shadow-lg"
-      aria-label="Chat with Baba Constructions and Developers on WhatsApp"
+      aria-label={`Chat with ${business.name} on WhatsApp`}
     />
   )
 }

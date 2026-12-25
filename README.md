@@ -1,4 +1,4 @@
-# Baba Constructions and Developers — Website
+# BABA CONSTRUCTION — Website
 
 Production-ready website for a residential and commercial contractor.
 Built with **React 19, Vite, JavaScript, React Router, Tailwind CSS v4,
@@ -9,14 +9,16 @@ Cloudflare Pages.
 
 | Field | Value |
 |---|---|
-| Name | Baba Constructions and Developers |
+| Firm name | BABA CONSTRUCTION |
+| Legal name | Nasiroddin Dadamiya Sayyed |
+| GSTIN | 27FTMPS8867K1ZD |
 | Description | Residential and commercial contractor |
 | Service areas | Pithan, Sambhaji Nagar, Jalna, Shevgao, Ambad, Pachod, Shagad Ahmednagar |
 | Services | New construction, renovation, interiors, turnkey projects |
 | Target clients | Homeowners, developers, businesses |
 | WhatsApp | 918806206695 (click-to-chat: `https://wa.me/918806206695`) |
 | Phone | 8806206695 |
-| Email | babaconstructioncivil@gmail.com |
+| Email | babagroup8806@gmail.com |
 | Office | Balaji Complex, Above VM gym, Paithan MIDC, Chh. Sambhajinagar - 431148 |
 | Domain | `[PLACEHOLDER]` babagroup.com or default subdomain (not confirmed) |
 
@@ -90,8 +92,8 @@ before launch).
 
 Keep content in `src/data/` so no code changes are needed for most edits:
 
-- `src/data/business.js` — name, phone, email, address, WhatsApp number,
-  service areas, registrations (placeholders), domain
+- `src/data/business.js` — firm details, phone, email, address, WhatsApp number,
+  service areas, homepage stats, registrations (placeholders), domain
 - `src/data/services.js` — services, scope, typical process
 - `src/data/projects.js` — project gallery, including the premium row-house
   launch and the residential construction/handover photo collection
@@ -154,8 +156,8 @@ If you need **every URL** to return static HTML with correct Open Graph tags
 
 ## Placeholder list (replace before launch)
 
-- Registrations / licences — `yearsInBusiness`, `registrations`, `gst`, `rera`
-  in `src/data/business.js` (not supplied)
+- Registrations / licences — `gst` is supplied; `yearsInBusiness`,
+  `registrations` and `rera` in `src/data/business.js` still need confirmation
 - Logo — supplied Baba Group logo is used in the navbar and footer
 - Project photos — supplied construction, completed-home and handover photos
   are in `src/assets/portfolio/`; add photo metadata in

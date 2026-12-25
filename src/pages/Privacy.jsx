@@ -11,7 +11,7 @@ export default function Privacy() {
     <>
       <Head
         title="Privacy Policy"
-        description="Privacy policy for Baba Constructions and Developers."
+        description={`Privacy policy for ${business.name}.`}
         path="/privacy"
       />
       <BusinessSchema />

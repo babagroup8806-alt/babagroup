@@ -28,7 +28,7 @@ export function Navbar() {
   }
 
   return (
-    <nav className="sticky top-0 z-40 border-b border-[var(--color-border)] bg-[var(--color-background)]/95 backdrop-blur supports-[backdrop-blur]:bg-[var(--color-background)]/80">
+    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[#1f2933] text-white shadow-sm">
       <div className="max-w-7xl mx-auto h-16 flex items-center gap-4 px-4 lg:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-2" aria-label={`${business.name} home`}>
           <img
@@ -38,7 +38,10 @@ export function Navbar() {
             height="44"
             className="h-11 w-14 shrink-0 rounded-md bg-white object-contain"
           />
-          <span className="max-w-[220px] truncate text-sm font-bold tracking-tight text-[var(--color-foreground)] sm:max-w-none sm:text-xl">
+          <span className="text-xs font-bold tracking-tight text-white sm:hidden">
+            {business.name}
+          </span>
+          <span className="hidden text-lg font-bold tracking-tight text-white xl:inline">
             {business.name}
           </span>
         </Link>
@@ -49,10 +52,10 @@ export function Navbar() {
               key={link.to}
               to={link.to}
               className={cn(
-                'text-sm font-medium transition-colors hover:text-[var(--color-accent)]',
+                'rounded-md px-3 py-2 text-sm font-medium transition-colors hover:text-[var(--color-accent)]',
                 isActive(link.to)
                   ? 'text-[var(--color-accent)] font-semibold'
-                  : 'text-[var(--color-muted-foreground)]'
+                  : 'text-white/80'
               )}
             >
               {link.label}
@@ -65,7 +68,7 @@ export function Navbar() {
           <WhatsAppButton
             context=""
             label="WhatsApp"
-            variant="outline"
+            variant="accent"
             size="sm"
             className="hidden sm:block"
           />
@@ -77,7 +80,7 @@ export function Navbar() {
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-label="Toggle menu"
-          className="lg:hidden inline-flex items-center rounded-md p-2 text-[var(--color-foreground)] hover:bg-[var(--color-primary-hover)] focus-visible:outline-2 focus-visible:outline-[var(--color-primary)]"
+          className="lg:hidden inline-flex items-center rounded-md p-2 text-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-[var(--color-accent)]"
         >
           {open ? <XIcon size={20} /> : <MenuIcon size={20} />}
           <span className="sr-only">Toggle menu</span>
@@ -86,19 +89,19 @@ export function Navbar() {
 
       {/* Mobile menu panel */}
       {open && (
-        <div className="lg:hidden border-t border-[var(--color-border)] bg-[var(--color-background)]">
+        <div className="lg:hidden border-t border-white/10 bg-[#1f2933]">
           <div className="px-4 py-4 space-y-2">
-            <ThemeToggle className="w-full justify-start px-0 bg-transparent hover:bg-transparent hover:text-[var(--color-accent)]" />
+            <ThemeToggle className="w-full justify-start bg-white/10 text-white hover:bg-white/20" />
             {links.map((link) => (
               <Link
                 key={link.to}
                 to={link.to}
                 onClick={() => setOpen(false)}
                 className={cn(
-                  'block px-4 py-3 text-sm font-medium transition-colors rounded-lg',
+                  'block rounded-md px-4 py-3 text-sm font-medium transition-colors',
                   isActive(link.to)
-                    ? 'bg-[var(--color-accent)]/10 text-[var(--color-accent)] font-semibold'
-                    : 'text-[var(--color-muted-foreground)] hover:bg-[var(--color-muted)]/5 hover:text-[var(--color-foreground)]'
+                    ? 'bg-white/10 text-[var(--color-accent)] font-semibold'
+                    : 'text-white/80 hover:bg-white/5 hover:text-white'
                 )}
               >
                 {link.label}

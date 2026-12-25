@@ -12,7 +12,7 @@ export default function Contact() {
     <>
       <Head
         title="Contact Us"
-        description="Get in touch with Baba Constructions and Developers — WhatsApp, call, email or visit our office."
+        description={`Get in touch with ${business.name} — WhatsApp, call, email or visit our office.`}
         path="/contact"
       />
       <BusinessSchema />
@@ -84,6 +84,20 @@ export default function Contact() {
                         <p className="text-sm text-[var(--color-muted)] leading-relaxed max-w-xs">
                           {business.address}
                         </p>
+                        <dl className="mt-3 space-y-1 text-xs text-[var(--color-muted)]">
+                          <div>
+                            <dt className="inline font-medium text-[var(--color-foreground)]">Firm name: </dt>
+                            <dd className="inline">{business.name}</dd>
+                          </div>
+                          <div>
+                            <dt className="inline font-medium text-[var(--color-foreground)]">Legal name: </dt>
+                            <dd className="inline">{business.legalName}</dd>
+                          </div>
+                          <div>
+                            <dt className="inline font-medium text-[var(--color-foreground)]">GSTIN: </dt>
+                            <dd className="inline">{business.gst}</dd>
+                          </div>
+                        </dl>
                       </div>
                     </li>
                     <li className="flex items-start gap-4">

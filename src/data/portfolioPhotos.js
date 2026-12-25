@@ -14,14 +14,18 @@ import modernHomeFamily from '../assets/portfolio/modern-home-family.jpeg'
 export const portfolioPhotos = [
   { src: constructionStage, alt: 'Residential home under construction with scaffolding', caption: 'Construction in progress' },
   { src: residentialBuildStage, alt: 'Masonry and structural work on a residential building', caption: 'Structural and masonry work' },
-  { src: orangeHomeHandover, alt: 'Completed orange-accented home at handover', caption: 'Completed home' },
+  { src: orangeHomeHandover, alt: 'Completed orange-accented home at handover', caption: 'Completed home', projectStatus: 'Completed' },
   { src: masonryConstruction, alt: 'Multi-storey building during masonry construction', caption: 'Building work in progress' },
   { src: homeTeamVisit, alt: 'Baba Group team at a completed home', caption: 'At the home site' },
-  { src: familyHandover, alt: 'Family at the entrance of a completed home', caption: 'Home handover' },
+  { src: familyHandover, alt: 'Family at the entrance of a completed home', caption: 'Home handover', projectStatus: 'Completed' },
   { src: siteGroundbreaking, alt: 'Baba Group team and residents at a site ceremony', caption: 'Site ceremony' },
   { src: homeDesignPresentation, alt: 'Home design presentation with a client', caption: 'Design discussion' },
-  { src: clientKeyPresentation, alt: 'Baba Group team presenting a house key to a client', caption: 'Client handover' },
-  { src: finishedHomeHandover, alt: 'Finished residential home with its new owners', caption: 'Residential project' },
-  { src: modernHomeHandover, alt: 'Baba Group team presenting a home key', caption: 'Key presentation' },
-  { src: modernHomeFamily, alt: 'Completed modern home with family and Baba Group team', caption: 'Completed home' },
+  { src: clientKeyPresentation, alt: 'Baba Group team presenting a house key to a client', caption: 'Client handover', projectStatus: 'Completed' },
+  { src: finishedHomeHandover, alt: 'Finished residential home with its new owners', caption: 'Residential project', projectStatus: 'Completed' },
+  { src: modernHomeHandover, alt: 'Baba Group team presenting a home key', caption: 'Key presentation', projectStatus: 'Completed' },
+  { src: modernHomeFamily, alt: 'Completed modern home with family and Baba Group team', caption: 'Completed home', projectStatus: 'Completed' },
 ]
+
+export const completedProjectPhotos = portfolioPhotos.filter(
+  (photo) => photo.projectStatus === 'Completed',
+)

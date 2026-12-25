@@ -1,6 +1,6 @@
 /* ------------------------------------------------------------------
    Site footer: WhatsApp CTA, contact details, quick links,
-   registrations placeholders and placeholder list note.
+   business contact and registration details.
 ------------------------------------------------------------------ */
 
 import { Link } from 'react-router-dom'
@@ -72,6 +72,12 @@ export function Footer() {
               </li>
               <li className="max-w-xs">
                 {business.address}
+              </li>
+              <li>
+                <span className="font-medium">Legal name:</span> {business.legalName}
+              </li>
+              <li>
+                <span className="font-medium">GSTIN:</span> {business.gst}
               </li>
             </ul>
           </div>

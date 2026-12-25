@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
-   Services offered by Baba Constructions and Developers.
+   Services offered by BABA CONSTRUCTION.
    Each service has a scope and a typical process used on the
    Services page and the per-service detail pages.
 ------------------------------------------------------------------ */
