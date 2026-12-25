@@ -4,12 +4,18 @@
    Services page and the per-service detail pages.
 ------------------------------------------------------------------ */
 
+import constructionStage from '../assets/portfolio/house-construction-stage.jpeg'
+import homeDesignPresentation from '../assets/portfolio/home-design-presentation.jpeg'
+import familyHandover from '../assets/portfolio/family-home-handover.jpeg'
+
 export const services = [
   {
     id: "new-construction",
     name: "New Construction",
     summary:
       "Ground-up residential and commercial buildings, from foundation to handover.",
+    image: constructionStage,
+    imageAlt: 'Residential home under construction with scaffolding',
     scope: [
       "Site evaluation and soil testing",
       "Plan approval and permitting support",
@@ -57,6 +63,8 @@ export const services = [
     name: "Interiors",
     summary:
       "Interior design and execution for homes, offices and commercial interiors.",
+    image: homeDesignPresentation,
+    imageAlt: 'Baba Group team presenting a home design to a client',
     scope: [
       "Space planning and layout",
       "Modular kitchens and wardrobes",
@@ -80,6 +88,8 @@ export const services = [
     name: "Turnkey Projects",
     summary:
       "End-to-end project delivery — design, approvals, construction and handover, ready to occupy.",
+    image: familyHandover,
+    imageAlt: 'Family at the entrance of a completed home',
     scope: [
       "Architectural design and drawings",
       "Statutory approvals and NOCs",

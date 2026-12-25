@@ -5,6 +5,7 @@
 import { Head, BusinessSchema } from '../components/ui/Head'
 import { findService } from '../data/services'
 import { WhatsAppButton } from '../components/ui/WhatsAppButton'
+import { ImagePlaceholder } from '../components/ui/ImagePlaceholder'
 import { useParams } from 'react-router-dom'
 
 export default function ServiceDetail() {
@@ -60,10 +61,21 @@ export default function ServiceDetail() {
 
             <div className="grid md:grid-cols-2 gap-10">
               <div className="space-y-6">
-                <div className="aspect-[5/3.5] rounded-2xl border border-[var(--color-border)] bg-[var(--color-primary)] relative overflow-hidden">
-                  <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px)', backgroundSize: '24px 24px' }} />
-                  <div className="absolute inset-x-[18%] bottom-[12%] h-[70%] border-[8px] border-[var(--color-accent)] bg-white/5" />
-                </div>
+                {service.image ? (
+                  <ImagePlaceholder
+                    src={service.image}
+                    alt={service.imageAlt}
+                    label={service.imageAlt}
+                    width={600}
+                    height={420}
+                    className="aspect-[5/3.5] rounded-2xl"
+                  />
+                ) : (
+                  <div className="aspect-[5/3.5] rounded-2xl border border-[var(--color-border)] bg-[var(--color-primary)] relative overflow-hidden">
+                    <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px)', backgroundSize: '24px 24px' }} />
+                    <div className="absolute inset-x-[18%] bottom-[12%] h-[70%] border-[8px] border-[var(--color-accent)] bg-white/5" />
+                  </div>
+                )}
                 <div className="pt-4 border-t border-[var(--color-border)]">
                   <WhatsAppButton
                     context={`service detail — ${service.name}`}

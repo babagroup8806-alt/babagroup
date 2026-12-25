@@ -8,7 +8,7 @@ import { motion } from 'framer-motion'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { Button } from '../ui/Button'
 import { business } from '../../data/business'
-import heroProject from '../../assets/brand/baba-holding.jpeg'
+import heroProject from '../../assets/portfolio/modern-home-family.jpeg'
 
 export function Hero() {
   return (
@@ -116,8 +116,8 @@ function ArchitecturalVisual() {
       >
         <img
           src={heroProject}
-          alt="Baba Group premium row-house development"
-          className="aspect-[4/5] h-full w-full object-cover"
+          alt="Completed modern home with family and Baba Group team"
+          className="aspect-[4/5] h-full w-full object-cover object-center"
         />
       </motion.div>
       <motion.div
@@ -125,8 +125,8 @@ function ArchitecturalVisual() {
         transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }}
         className="absolute -bottom-5 left-5 rounded-xl border border-[var(--color-border)] bg-[var(--color-background)] px-4 py-3 shadow-xl"
       >
-        <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">New launch</p>
-        <p className="mt-1 text-sm font-bold text-[var(--color-foreground)]">Premium row houses</p>
+        <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">Baba Group</p>
+        <p className="mt-1 text-sm font-bold text-[var(--color-foreground)]">Homes built with care</p>
       </motion.div>
     </motion.div>
   )

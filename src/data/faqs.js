@@ -31,6 +31,6 @@ export const faqs = [
   {
     q: "Can I see photos of your past work?",
     a:
-      "Our project portfolio is being updated. Contact us on WhatsApp to discuss the type of work you need and arrange a suitable reference.",
+      "Yes. Browse our construction progress, completed homes, design discussions and handover photos on the Projects page.",
   },
 ]

@@ -127,15 +127,21 @@ function RealProjectCard({ project }) {
     <div className="space-y-8">
       <div className="grid md:grid-cols-2 gap-6">
         <div className="space-y-3">
-          {project.images.map((img, i) => (
-            <ImagePlaceholder
-              key={i}
-              src={img}
-              label={project.name}
-              alt={`${project.name} photo ${i + 1}`}
-              width={600}
-              height={500}
-            />
+          {project.images.map((image, i) => (
+            <figure key={image.src} className="overflow-hidden rounded-xl border border-[var(--color-border)] bg-[var(--color-background)]">
+              <ImagePlaceholder
+                src={image.src}
+                label={image.alt}
+                alt={image.alt}
+                fit={image.fit}
+                width={600}
+                height={420}
+                className={`aspect-[4/3] ${image.fit === 'contain' ? 'bg-white' : ''}`}
+              />
+              <figcaption className="px-3 py-2 text-sm text-[var(--color-muted)]">
+                {image.caption || `${project.name} photo ${i + 1}`}
+              </figcaption>
+            </figure>
           ))}
         </div>
         <div>

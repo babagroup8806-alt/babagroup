@@ -7,10 +7,8 @@ import { Link, useLocation } from 'react-router-dom'
 import { FaBars as MenuIcon, FaTimes as XIcon } from 'react-icons/fa'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { ThemeToggle } from '../ui/ThemeToggle'
-import { ImagePlaceholder } from '../ui/ImagePlaceholder'
 import { business } from '../../data/business'
 import { cn } from '../../lib/utils'
-import launchArtwork from '../../assets/brand/baba-holding.jpeg'
 
 const links = [
   { to: '/', label: 'Home' },
@@ -32,26 +30,18 @@ export function Navbar() {
   return (
     <nav className="sticky top-0 z-40 border-b border-[var(--color-border)] bg-[var(--color-background)]/95 backdrop-blur supports-[backdrop-blur]:bg-[var(--color-background)]/80">
       <div className="max-w-7xl mx-auto h-16 flex items-center gap-4 px-4 lg:px-8">
-        <div className="flex items-center gap-2">
-          <span className="sr-only">{business.logoAlt}</span>
-          {business.logo.includes('PLACEHOLDER') ? (
-            <div className="flex h-9 w-9 items-center justify-center rounded-md bg-[var(--color-primary)] text-[var(--color-primary-foreground)] font-bold text-sm">
-              B
-            </div>
-          ) : (
-            <ImagePlaceholder
-              src={launchArtwork}
-              label="Baba Group premium row-house launch"
-              width={96}
-              height={40}
-              eager
-              className="h-10 w-24 rounded-md"
-            />
-          )}
-          <span className="font-bold text-xl tracking-tight text-[var(--color-foreground)]">
+        <Link to="/" className="flex min-w-0 items-center gap-2" aria-label={`${business.name} home`}>
+          <img
+            src={business.logo}
+            alt={business.logoAlt}
+            width="56"
+            height="44"
+            className="h-11 w-14 shrink-0 rounded-md bg-white object-contain"
+          />
+          <span className="max-w-[220px] truncate text-sm font-bold tracking-tight text-[var(--color-foreground)] sm:max-w-none sm:text-xl">
             {business.name}
           </span>
-        </div>
+        </Link>
 
         <div className="hidden lg:flex items-center gap-1">
           {links.map((link) => (

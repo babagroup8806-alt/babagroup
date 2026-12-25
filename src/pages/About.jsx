@@ -1,12 +1,12 @@
 /* ------------------------------------------------------------------
-   About page: story, team (placeholder), registrations, safety &
-   quality practices.
+   About page: story, team, safety and quality practices.
 ------------------------------------------------------------------ */
 
 import { Head, BusinessSchema } from '../components/ui/Head'
 import { WhatsAppButton } from '../components/ui/WhatsAppButton'
 import { Button } from '../components/ui/Button'
 import { business } from '../data/business'
+import { portfolioPhotos } from '../data/portfolioPhotos'
 
 export default function About() {
   return (
@@ -121,16 +121,23 @@ export default function About() {
           </div>
         </section>
 
-        {/* Team — not invented */}
+        {/* Team and handover moments */}
         <section className="px-4 py-16 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
+          <div className="max-w-7xl mx-auto text-center">
             <h2 className="text-2xl font-bold text-[var(--color-foreground)] mb-4">
-              Our team
+              The people behind each project
             </h2>
             <p className="text-[var(--color-muted)] mb-8">
-              Team member details and photos are not yet available. This
-              section will be populated once provided.
+              Site visits, design discussions and handover moments are all part of the work.
             </p>
+            <div className="grid gap-5 text-left sm:grid-cols-2 lg:grid-cols-3">
+              {[portfolioPhotos[4], portfolioPhotos[7], portfolioPhotos[8]].map((photo) => (
+                <figure key={photo.src} className="overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)]">
+                  <img src={photo.src} alt={photo.alt} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                  <figcaption className="px-4 py-3 text-sm font-medium text-[var(--color-foreground)]">{photo.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
             <div className="mt-8 flex justify-center gap-4">
               <WhatsAppButton
                 context="team enquiry"

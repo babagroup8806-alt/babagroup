@@ -93,8 +93,10 @@ Keep content in `src/data/` so no code changes are needed for most edits:
 - `src/data/business.js` — name, phone, email, address, WhatsApp number,
   service areas, registrations (placeholders), domain
 - `src/data/services.js` — services, scope, typical process
-- `src/data/projects.js` — project gallery (currently placeholder; add real
-  projects + images in `src/assets/projects/`)
+- `src/data/projects.js` — project gallery, including the premium row-house
+  launch and the residential construction/handover photo collection
+- `src/data/portfolioPhotos.js` — captions and alt text for the supplied
+  portfolio photos in `src/assets/portfolio/`
 - `src/data/faqs.js` — frequently asked questions
 
 Add real project photos to `src/assets/projects/` and reference them in
@@ -154,9 +156,10 @@ If you need **every URL** to return static HTML with correct Open Graph tags
 
 - Registrations / licences — `yearsInBusiness`, `registrations`, `gst`, `rera`
   in `src/data/business.js` (not supplied)
-- Logo — `business.logo` (not yet available; a letter "B" placeholder is shown)
-- Project photos — add to `src/assets/projects/` and `src/data/projects.js`
-  (gallery is a placeholder state until real projects exist)
+- Logo — supplied Baba Group logo is used in the navbar and footer
+- Project photos — supplied construction, completed-home and handover photos
+  are in `src/assets/portfolio/`; add photo metadata in
+  `src/data/portfolioPhotos.js`
 - Testimonials — hidden until real customer feedback is provided
 - Domain — `business.domain` in `src/data/business.js` (not confirmed;
   `babagroup.com` or default subdomain)

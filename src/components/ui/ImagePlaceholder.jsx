@@ -1,8 +1,6 @@
 /* ------------------------------------------------------------------
-   ImagePlaceholder — renders a clearly-labelled placeholder image
-   when real photos are not yet available. Never presented as our own
-   work. Accepts an optional real `src`; when provided it renders a
-   normal lazy-loaded img.
+   ImagePlaceholder — renders an image when a source is supplied or a
+   labelled fallback when it is not. Supports contain or cover fitting.
 ------------------------------------------------------------------ */
 
 import { FaImage as ImageIcon } from 'react-icons/fa'
@@ -16,6 +14,7 @@ export function ImagePlaceholder({
   height,
   className = '',
   eager = false,
+  fit = 'cover',
 }) {
   // If a real src is given, render a proper (lazy-loaded) image.
   if (src) {
@@ -28,8 +27,8 @@ export function ImagePlaceholder({
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
         className={cn(
-          'block w-full h-full object-cover rounded-lg',
-          eager ? '' : '',
+          'block w-full h-full rounded-lg',
+          fit === 'contain' ? 'object-contain' : 'object-cover',
           className
         )}
       />

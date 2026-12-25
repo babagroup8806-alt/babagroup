@@ -1,7 +1,5 @@
 /* ------------------------------------------------------------------
    Projects gallery — filterable by type and status.
-   Real projects are not yet available; this shows a clearly-marked
-   placeholder state and the filter UI ready for real data.
 ------------------------------------------------------------------ */
 
 import { Head, BusinessSchema } from '../components/ui/Head'
@@ -115,11 +113,13 @@ function Gallery({ projects }) {
       {projects.map((project) => (
         <article key={project.id} className="group border border-[var(--color-border)] rounded-xl overflow-hidden">
           <ImagePlaceholder
-            src={project.images[0]}
+            src={project.images[0].src}
             label={project.name}
-            alt={`${project.name} project`}
+            alt={project.images[0].alt}
+            fit={project.images[0].fit}
             width={500}
             height={340}
+            className={project.images[0].fit === 'contain' ? 'aspect-[4/3] bg-white' : ''}
           />
           <div className="p-4">
             <h3 className="font-semibold text-[var(--color-foreground)]">

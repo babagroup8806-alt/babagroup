@@ -23,9 +23,18 @@ export function Footer() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* WhatsApp CTA column */}
           <div className="lg:col-span-4">
-            <span className="font-bold text-xl tracking-tight">
-              {business.name}
-            </span>
+            <div className="flex items-center gap-3">
+              <img
+                src={business.logo}
+                alt={business.logoAlt}
+                width="72"
+                height="54"
+                className="h-12 w-16 rounded-md bg-white object-contain"
+              />
+              <span className="font-bold text-xl tracking-tight">
+                {business.name}
+              </span>
+            </div>
             <p className="mt-2 text-[var(--color-muted)]/70 text-sm leading-relaxed">
               {business.description}. Serving
               {business.serviceAreas.join(', ')}.

@@ -1,7 +1,5 @@
 /* ------------------------------------------------------------------
-   Featured projects on the Home page.
-   Real project photos are not yet available — this shows a clearly
-   labelled placeholder and a WhatsApp CTA to request the portfolio.
+   Featured project highlights on the Home page.
 ------------------------------------------------------------------ */
 
 import { Link } from 'react-router-dom'
@@ -9,6 +7,7 @@ import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { FaDraftingCompass, FaHome, FaTools } from 'react-icons/fa'
 import { motion } from 'framer-motion'
 import projectLaunch from '../../assets/brand/baba-holding.jpeg'
+import { portfolioPhotos } from '../../data/portfolioPhotos'
 
 const capabilities = [
   { title: 'Residential construction', text: 'From independent homes to renovations and extensions.', icon: FaHome },
@@ -37,13 +36,13 @@ export function FeaturedProjects() {
           className="mb-8 overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)] shadow-lg"
         >
           <div className="grid lg:grid-cols-[1.25fr_.75fr]">
-            <div className="overflow-hidden">
+            <div className="aspect-[4/3] overflow-hidden bg-white">
               <motion.img
                 whileHover={{ scale: 1.025 }}
                 transition={{ duration: 0.5 }}
                 src={projectLaunch}
                 alt="Baba Group premium row houses"
-                className="h-full min-h-72 w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
             <div className="flex flex-col justify-center p-6 lg:p-8">
@@ -74,10 +73,35 @@ export function FeaturedProjects() {
           ))}
         </div>
 
+        <div className="mt-14">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h3 className="text-2xl font-bold text-[var(--color-foreground)]">From construction to handover</h3>
+              <p className="mt-1 text-sm text-[var(--color-muted)]">A look at the homes and moments shared by Baba Group.</p>
+            </div>
+            <Link to="/projects" className="text-sm font-semibold text-[var(--color-accent)] hover:underline">
+              View all photos →
+            </Link>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[portfolioPhotos[0], portfolioPhotos[2], portfolioPhotos[5], portfolioPhotos[11]].map((photo) => (
+              <motion.figure
+                key={photo.src}
+                whileHover={{ y: -4 }}
+                transition={{ duration: 0.2 }}
+                className="overflow-hidden rounded-xl border border-[var(--color-border)] bg-[var(--color-background)] shadow-sm"
+              >
+                <img src={photo.src} alt={photo.alt} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-[var(--color-foreground)]">{photo.caption}</figcaption>
+              </motion.figure>
+            ))}
+          </div>
+        </div>
+
         <div className="mt-12 text-center">
           <WhatsAppButton
             context="featured projects enquiry"
-            label="Ask about our past projects on WhatsApp"
+            label="Ask about this development on WhatsApp"
             variant="outline"
             size="lg"
           />
