@@ -29,9 +29,11 @@ export function WorkProcess() {
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5" role="list">
           {steps.map((step, i) => {
             return (
-              <li key={step.title} className="flex flex-col gap-3 border border-[var(--color-border)] bg-[var(--color-background)] p-5">
+              <li key={step.title} className="premium-surface flex flex-col gap-3 rounded-xl border border-[var(--color-border)] bg-[var(--color-background)] p-5">
                 <span className="font-mono text-xs font-bold tracking-wider text-[var(--color-accent)]">
-                  STAGE / 0{i + 1}
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[var(--color-primary)] text-[var(--color-primary-foreground)]">
+                    0{i + 1}
+                  </span>
                 </span>
                 <h3 className="font-semibold text-[var(--color-foreground)]">
                   {step.title}

@@ -18,7 +18,15 @@ export function Hero() {
   const [activePhotoIndex, setActivePhotoIndex] = useState(0)
   const [isHovered, setIsHovered] = useState(false)
   const [isFocused, setIsFocused] = useState(false)
+  const [selectedProjectType, setSelectedProjectType] = useState('New construction')
   const activePhoto = portfolioPhotos[activePhotoIndex]
+  const projectTypes = [
+    'New construction',
+    'Renovation',
+    'Interiors',
+    'Commercial',
+    'Not sure yet',
+  ]
 
   useEffect(() => {
     if (isHovered || isFocused) return undefined
@@ -75,10 +83,37 @@ export function Hero() {
             Build and handover
           </div>
 
+          <fieldset className="mt-6">
+            <legend className="mb-2 text-sm font-semibold text-white">
+              What are you planning?
+            </legend>
+            <div className="flex flex-wrap gap-2">
+              {projectTypes.map((projectType) => {
+                const isSelected = selectedProjectType === projectType
+
+                return (
+                  <button
+                    key={projectType}
+                    type="button"
+                    aria-pressed={isSelected}
+                    onClick={() => setSelectedProjectType(projectType)}
+                    className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                      isSelected
+                        ? 'border-[#f3c96b] bg-[#f3c96b] text-[#071826]'
+                        : 'border-white/40 bg-white/10 text-white hover:border-white hover:bg-white/20'
+                    }`}
+                  >
+                    {projectType}
+                  </button>
+                )
+              })}
+            </div>
+          </fieldset>
+
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <WhatsAppButton
-              context="new project enquiry"
-              label="Talk about your project"
+              context={`new project enquiry — ${selectedProjectType}`}
+              label={`Ask about ${selectedProjectType.toLowerCase()}`}
               variant="accent"
               size="lg"
               className="w-full sm:w-auto"

@@ -38,7 +38,7 @@ export function WhyChooseUs() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {reasons.map((reason) => (
-            <div key={reason.title} className="border border-[var(--color-border)] border-l-2 border-l-[var(--color-accent)] p-6">
+            <div key={reason.title} className="premium-surface rounded-xl border border-[var(--color-border)] border-l-2 border-l-[var(--color-accent)] bg-[var(--color-background)] p-6">
               <div className="w-9 h-9 rounded-lg bg-[var(--color-accent)]/10 text-[var(--color-accent)] flex items-center justify-center mb-4">
                 <CheckCircleIcon size={20} />
               </div>

@@ -33,7 +33,7 @@ export function FeaturedProjects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.65 }}
-          className="mb-8 overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)] shadow-lg"
+          className="premium-surface mb-8 overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)] shadow-lg"
         >
           <div className="grid lg:grid-cols-[1.25fr_.75fr]">
             <div className="aspect-[4/3] overflow-hidden bg-white">
@@ -62,7 +62,7 @@ export function FeaturedProjects() {
 
         <div className="grid md:grid-cols-3 gap-6">
           {capabilities.map(({ title, text, icon: Icon, to }) => (
-            <article key={title} className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)] p-6">
+            <article key={title} className="premium-surface rounded-2xl border border-[var(--color-border)] bg-[var(--color-background)] p-6">
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-accent)]/10 text-[var(--color-accent)]">
                 <Icon size={22} />
               </div>

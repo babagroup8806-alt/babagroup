@@ -8,6 +8,7 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { Navbar } from './components/layout/Navbar'
 import { Footer } from './components/layout/Footer'
 import { FloatingWhatsApp } from './components/layout/FloatingWhatsApp'
+import { WelcomeNotice } from './components/ui/WelcomeNotice'
 
 const Home = lazy(() => import('./pages/Home'))
 const About = lazy(() => import('./pages/About'))
@@ -45,6 +46,7 @@ function App() {
     <BrowserRouter>
       <ScrollToTop />
       <Suspense fallback={null}>
+        <WelcomeNotice />
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />

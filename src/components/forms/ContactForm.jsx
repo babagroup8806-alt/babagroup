@@ -8,6 +8,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button } from '../ui/Button'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
+import { business } from '../../data/business'
 
 const projectTypes = [
   'New construction',
@@ -41,7 +42,10 @@ export default function ContactForm({ className = '' }) {
     _hp: '',
   })
 
-  const endpoint = import.meta.env.VITE_FORMSPREE_ENDPOINT
+  const endpoint = (import.meta.env.VITE_FORMSPREE_ENDPOINT || '').trim()
+  const hasValidEndpoint = /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(
+    endpoint,
+  )
 
   const validate = () => {
     const next = {}
@@ -49,6 +53,12 @@ export default function ContactForm({ className = '' }) {
     const phoneRe = /^[0-9\s+-]{7,}$/
     if (!formData.phone.trim()) next.phone = 'Please enter your phone number'
     else if (!phoneRe.test(formData.phone)) next.phone = 'Enter a valid phone number'
+    if (
+      formData.email.trim() &&
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())
+    ) {
+      next.email = 'Enter a valid email address'
+    }
     if (!formData.projectType) next.projectType = 'Please select a project type'
     if (!formData.location.trim()) next.location = 'Please enter your location'
     if (!formData.message.trim()) next.message = 'Please enter a message'
@@ -69,8 +79,8 @@ export default function ContactForm({ className = '' }) {
       setStatus('success') // silently ignore bot submissions
       return
     }
-    if (!endpoint) {
-      setStatus('error')
+    if (!hasValidEndpoint) {
+      setStatus('not-configured')
       return
     }
 
@@ -78,7 +88,10 @@ export default function ContactForm({ className = '' }) {
     try {
       const response = await fetch(endpoint, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          Accept: 'application/json',
+          'Content-Type': 'application/json',
+        },
         body: JSON.stringify({
           name: formData.name,
           phone: formData.phone,
@@ -166,17 +179,23 @@ export default function ContactForm({ className = '' }) {
       </div>
 
       <div className="space-y-2">
-        <label className="block text-sm font-medium text-[var(--color-foreground)]">
+        <label htmlFor="contact-email" className="block text-sm font-medium text-[var(--color-foreground)]">
           Email address
         </label>
         <input
+          id="contact-email"
           type="email"
           name="email"
           value={formData.email}
           onChange={handleChange('email')}
           className="input-field"
           placeholder="you@example.com"
+          aria-invalid={!!errors.email}
+          aria-describedby={errors.email ? 'email-error' : undefined}
         />
+        {errors.email && (
+          <p id="email-error" className="text-[var(--color-accent)] text-sm">{errors.email}</p>
+        )}
       </div>
 
       <div className="grid md:grid-cols-2 gap-6">
@@ -278,6 +297,48 @@ export default function ContactForm({ className = '' }) {
           {status === 'submitting' ? 'Sending…' : 'Send message'}
         </Button>
       </div>
+      {status === 'not-configured' && (
+        <div
+          className="mt-5 rounded-lg border border-[var(--color-accent)]/40 bg-[var(--color-accent)]/5 p-4 text-sm text-[var(--color-foreground)]"
+          role="alert"
+        >
+          <p>
+            The online form is not set up yet. Please call{' '}
+            <a className="font-semibold underline" href={`tel:${business.phone}`}>
+              {business.phone}
+            </a>{' '}
+            or contact us on WhatsApp.
+          </p>
+          <WhatsAppButton
+            context="contact form setup"
+            label="Message us on WhatsApp"
+            variant="outline"
+            size="sm"
+            className="mt-3"
+          />
+        </div>
+      )}
+      {status === 'error' && (
+        <div
+          className="mt-5 rounded-lg border border-red-500/40 bg-red-500/5 p-4 text-sm text-[var(--color-foreground)]"
+          role="alert"
+        >
+          <p>
+            We couldn’t send your message. Please try again or call{' '}
+            <a className="font-semibold underline" href={`tel:${business.phone}`}>
+              {business.phone}
+            </a>
+            .
+          </p>
+          <WhatsAppButton
+            context="contact form delivery issue"
+            label="Message us on WhatsApp"
+            variant="outline"
+            size="sm"
+            className="mt-3"
+          />
+        </div>
+      )}
     </form>
   )
 }

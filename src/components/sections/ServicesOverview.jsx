@@ -32,7 +32,7 @@ export function ServicesOverview() {
             return (
             <article
               key={service.id}
-              className="group border border-[var(--color-border)] border-t-2 border-t-[var(--color-accent)]/70 rounded-xl p-6 transition-colors hover:border-[var(--color-accent)]"
+              className="premium-surface group rounded-xl border border-[var(--color-border)] border-t-2 border-t-[var(--color-accent)]/70 bg-[var(--color-background)] p-6 transition-colors hover:border-[var(--color-accent)]"
             >
               <div className="mb-5 flex items-center justify-between">
                 <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-[var(--color-primary)] text-[var(--color-primary-foreground)]">

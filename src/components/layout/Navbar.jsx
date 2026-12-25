@@ -28,20 +28,20 @@ export function Navbar() {
   }
 
   return (
-    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[#183b56] text-white shadow-sm">
-      <div className="max-w-7xl mx-auto h-16 flex items-center gap-4 px-4 lg:px-8">
+    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[#142f45]/95 text-white shadow-lg shadow-[#071826]/10 backdrop-blur-md">
+      <div className="mx-auto flex h-[76px] max-w-7xl items-center gap-5 px-4 lg:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-2" aria-label={`${business.name} home`}>
           <img
             src={business.logo}
             alt={business.logoAlt}
-            width="56"
-            height="44"
-            className="h-11 w-14 shrink-0 rounded-md bg-white object-contain"
+            width="60"
+            height="48"
+            className="h-12 w-[60px] shrink-0 rounded-lg bg-white p-0.5 object-contain"
           />
-          <span className="text-xs font-bold tracking-tight text-white sm:hidden">
+          <span className="text-sm font-bold tracking-wide text-white sm:hidden">
             {business.name}
           </span>
-          <span className="hidden text-lg font-bold tracking-tight text-white xl:inline">
+          <span className="hidden text-base font-bold tracking-wide text-white md:inline xl:text-lg">
             {business.name}
           </span>
         </Link>
@@ -51,10 +51,11 @@ export function Navbar() {
             <Link
               key={link.to}
               to={link.to}
+              aria-current={isActive(link.to) ? 'page' : undefined}
               className={cn(
-                'rounded-md px-3 py-2 text-sm font-medium transition-colors hover:text-[var(--color-accent)]',
+                'rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-white/5 hover:text-[var(--color-accent)]',
                 isActive(link.to)
-                  ? 'text-[var(--color-accent)] font-semibold'
+                  ? 'bg-white/5 text-[var(--color-accent)] font-semibold'
                   : 'text-white/80'
               )}
             >

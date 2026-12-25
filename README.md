@@ -2,8 +2,8 @@
 
 Production-ready website for a residential and commercial contractor.
 Built with **React 19, Vite, JavaScript, React Router, Tailwind CSS v4,
-Motion and react-icons**. Static build, ready to deploy on Netlify or
-Cloudflare Pages.
+Motion and react-icons**. Static build, deployed on Vercel and compatible
+with Netlify or Cloudflare Pages.
 
 ## Business details (from the brief)
 
@@ -57,9 +57,8 @@ WhatsApp buttons in the navbar, hero, contact page, footer and project pages.
 # install dependencies
 npm install
 
-# copy env example and add your Formspree endpoint
-cp .env.example .env
-# edit .env and set VITE_FORMSPREE_ENDPOINT
+# copy .env.example to .env.local and add your Formspree endpoint
+# edit .env.local and set VITE_FORMSPREE_ENDPOINT
 
 # start dev server
 npm run dev
@@ -77,16 +76,26 @@ npm run lint
 ## Environment variables
 
 `VITE_` variables are visible in the browser — **do not put secrets in them**.
+The Formspree form ID is an endpoint identifier, not an email-service secret.
 
-Create `.env` (from `.env.example`):
+To receive contact form enquiries by email:
 
-```
-VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
-```
+1. Create a Formspree account and a form at https://formspree.io/.
+2. Set the form's email notification recipient to `babagroup8806@gmail.com`
+   and complete any email verification Formspree requests.
+3. This project's Formspree endpoint is
+   `https://formspree.io/f/mbgyqolw`. It is set in the local `.env.local` file.
+4. In Vercel, open **Project Settings → Environment Variables** and add
+   `VITE_FORMSPREE_ENDPOINT` with the value
+   `https://formspree.io/f/mbgyqolw`. Select **Production** (and **Preview**
+   if you want forms enabled on preview deployments), save, then redeploy.
+   Vite embeds this value at build time, so changing it does not update an
+   existing deployment.
+5. Submit a test enquiry and check the recipient inbox and spam folder.
 
-Get a Formspree endpoint at https://formspree.io/. Until this is set, the
-contact form will show an error state on submit (expected — configure it
-before launch).
+The contact form is configured to submit to Formspree. Email delivery still
+depends on the Formspree notification recipient being verified and the
+endpoint being configured in Vercel.
 
 ## How to edit content
 
