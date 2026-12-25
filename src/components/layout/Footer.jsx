@@ -36,8 +36,7 @@ export function Footer() {
               </span>
             </div>
             <p className="mt-2 text-[var(--color-muted)]/70 text-sm leading-relaxed">
-              {business.description}. Serving
-              {business.serviceAreas.join(', ')}.
+              {business.description}. Serving {business.serviceAreas.join(', ')}.
             </p>
             <WhatsAppButton
               context=""

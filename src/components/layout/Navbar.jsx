@@ -28,7 +28,7 @@ export function Navbar() {
   }
 
   return (
-    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[#1f2933] text-white shadow-sm">
+    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[#183b56] text-white shadow-sm">
       <div className="max-w-7xl mx-auto h-16 flex items-center gap-4 px-4 lg:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-2" aria-label={`${business.name} home`}>
           <img
@@ -89,7 +89,7 @@ export function Navbar() {
 
       {/* Mobile menu panel */}
       {open && (
-        <div className="lg:hidden border-t border-white/10 bg-[#1f2933]">
+        <div className="lg:hidden border-t border-white/10 bg-[#183b56]">
           <div className="px-4 py-4 space-y-2">
             <ThemeToggle className="w-full justify-start bg-white/10 text-white hover:bg-white/20" />
             {links.map((link) => (

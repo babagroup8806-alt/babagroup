@@ -3,11 +3,11 @@
 ------------------------------------------------------------------ */
 
 const steps = [
-  { title: 'Consultation', body: 'We discuss your needs, budget and site.' },
-  { title: 'Site visit', body: 'Our team visits the property to assess the work.' },
-  { title: 'Design & estimate', body: 'You get a clear plan and transparent quote.' },
-  { title: 'Execution', body: 'Construction begins with quality checks at each stage.' },
-  { title: 'Handover', body: 'Final inspection and handover of your completed project.' },
+  { title: 'Consultation', body: 'Confirm project requirements, priorities and budget.' },
+  { title: 'Site assessment', body: 'Review the property and define the work scope.' },
+  { title: 'Plan & estimate', body: 'Agree the plan, materials, estimate and timeline.' },
+  { title: 'Construction', body: 'Coordinate the work and check progress by stage.' },
+  { title: 'Inspection & handover', body: 'Complete final checks and hand over the project.' },
 ]
 
 export function WorkProcess() {
@@ -15,21 +15,23 @@ export function WorkProcess() {
     <section className="px-4 py-16 lg:px-8 bg-[var(--color-muted)]/5" id="process">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-14">
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">
+            Project methodology
+          </p>
           <h2 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">
-            How we work
+            A clear sequence from assessment to handover
           </h2>
           <p className="mt-4 text-[var(--color-muted)]">
-            From first chat to handover, here is what to expect.
+            Each stage has a defined scope, next step and point of review.
           </p>
         </div>
 
-        <ol className="grid md:grid-cols-3 gap-6 relative" role="list">
+        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5" role="list">
           {steps.map((step, i) => {
-            const isLast = i === steps.length - 1
             return (
-              <li key={step.title} className="relative flex flex-col gap-3 p-6 rounded-xl border border-[var(--color-border)] bg-[var(--color-background)]">
-                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[var(--color-primary)] text-[var(--color-primary-foreground)] text-xs font-bold">
-                  {i + 1}
+              <li key={step.title} className="flex flex-col gap-3 border border-[var(--color-border)] bg-[var(--color-background)] p-5">
+                <span className="font-mono text-xs font-bold tracking-wider text-[var(--color-accent)]">
+                  STAGE / 0{i + 1}
                 </span>
                 <h3 className="font-semibold text-[var(--color-foreground)]">
                   {step.title}
@@ -37,9 +39,6 @@ export function WorkProcess() {
                 <p className="text-sm text-[var(--color-muted)] leading-relaxed">
                   {step.body}
                 </p>
-                {!isLast && (
-                  <span className="absolute -top-2 left-1/2 -translate-x-1/2 w-4 h-4 rotate-45 border-t border-l border-[var(--color-border)] bg-[var(--color-background)]" />
-                )}
               </li>
             )
           })}

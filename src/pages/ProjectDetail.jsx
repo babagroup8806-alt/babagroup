@@ -123,10 +123,12 @@ function PlaceholderCard({ project }) {
 }
 
 function RealProjectCard({ project }) {
+  const hasGallery = project.images.length > 1
+
   return (
     <div className="space-y-8">
-      <div className="grid md:grid-cols-2 gap-6">
-        <div className="space-y-3">
+      <div className={hasGallery ? 'space-y-8' : 'grid md:grid-cols-2 gap-6'}>
+        <div className={hasGallery ? 'grid gap-4 sm:grid-cols-2 lg:grid-cols-3' : 'space-y-3'}>
           {project.images.map((image, i) => (
             <figure key={image.src} className="overflow-hidden rounded-xl border border-[var(--color-border)] bg-[var(--color-background)]">
               <ImagePlaceholder

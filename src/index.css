@@ -1,26 +1,25 @@
 @import "tailwindcss";
 
 /* --------------------------------------------------------------
-   Baba Group palette inspired by the supplied charcoal-and-amber
-   reference page and the supplied logo.
+   Clean civil-engineering palette: navy, steel neutrals and amber.
 -------------------------------------------------------------- */
 
 @theme {
-  --color-background: #f5f3ef;
-  --color-foreground: #333333;
+  --color-background: #f7f9fb;
+  --color-foreground: #1c2b39;
 
-  --color-muted: #66717a;
-  --color-muted-foreground: #7a838b;
+  --color-muted: #5d6d7b;
+  --color-muted-foreground: #788795;
 
-  --color-border: #e3dfd8;
-  --color-border-hover: #cfc8bd;
+  --color-border: #dce4ea;
+  --color-border-hover: #bdcbd6;
 
-  --color-primary: #1f2933;
-  --color-primary-hover: #37424d;
+  --color-primary: #183b56;
+  --color-primary-hover: #244f6f;
   --color-primary-foreground: #ffffff;
 
-  --color-accent: #e08a1e;
-  --color-accent-hover: #c87512;
+  --color-accent: #d7882e;
+  --color-accent-hover: #ba6e1c;
   --color-accent-foreground: #ffffff;
 
   --color-success: #15803d;

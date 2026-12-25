@@ -4,15 +4,15 @@ export function BusinessStats() {
   return (
     <section
       aria-label={`${business.name} at a glance`}
-      className="border-y border-[var(--color-border)] bg-[var(--color-muted)]/5 px-4 py-8 lg:px-8"
+      className="bg-[var(--color-primary)] px-4 py-5 text-[var(--color-primary-foreground)] lg:px-8"
     >
-      <dl className="mx-auto grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3">
+      <dl className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-white/15 sm:grid-cols-4 sm:divide-y-0">
         {business.stats.map(({ number, label }) => (
           <div
             key={label}
-            className="flex flex-col-reverse items-center justify-center rounded-xl border border-[var(--color-border)] bg-[var(--color-background)] px-4 py-6 text-center"
+            className="flex flex-col-reverse items-center justify-center px-3 py-4 text-center sm:py-5"
           >
-            <dt className="mt-1 text-sm font-medium text-[var(--color-muted)]">
+            <dt className="mt-1 text-xs font-medium uppercase tracking-[0.1em] text-white/70">
               {label}
             </dt>
             <dd className="text-3xl font-bold tracking-tight text-[var(--color-accent)]">

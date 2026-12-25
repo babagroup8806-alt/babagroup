@@ -13,13 +13,16 @@ export function ServicesOverview() {
   return (
     <section className="px-4 py-16 lg:px-8" id="services">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-12">
+        <div className="mb-12 max-w-3xl">
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">
+            Civil engineering & construction
+          </p>
           <h2 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">
-            Our services
+            Practical solutions for every stage of a build
           </h2>
-          <p className="mt-4 text-[var(--color-muted)]">
-            Residential and commercial contractor — new construction,
-            renovation, interiors and turnkey projects.
+          <p className="mt-4 leading-relaxed text-[var(--color-muted)]">
+            From site assessment and structural work to renovation, interiors
+            and handover, our services support residential and commercial projects.
           </p>
         </div>
 
@@ -29,10 +32,15 @@ export function ServicesOverview() {
             return (
             <article
               key={service.id}
-              className="border border-[var(--color-border)] rounded-xl p-6 hover:border-[var(--color-accent)]/50 transition-colors"
+              className="group border border-[var(--color-border)] border-t-2 border-t-[var(--color-accent)]/70 rounded-xl p-6 transition-colors hover:border-[var(--color-accent)]"
             >
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-primary)] text-[var(--color-primary-foreground)]">
-                <Icon size={20} />
+              <div className="mb-5 flex items-center justify-between">
+                <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-[var(--color-primary)] text-[var(--color-primary-foreground)]">
+                  <Icon size={19} />
+                </span>
+                <span className="font-mono text-xs font-semibold tracking-wider text-[var(--color-muted-foreground)]">
+                  SERVICE / 0{index + 1}
+                </span>
               </div>
               <h3 className="text-lg font-semibold text-[var(--color-foreground)] mb-2">
                 {service.name}
