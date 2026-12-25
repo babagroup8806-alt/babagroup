@@ -1,0 +1,99 @@
+/* ------------------------------------------------------------------
+   Site footer: WhatsApp CTA, contact details, quick links,
+   registrations placeholders and placeholder list note.
+------------------------------------------------------------------ */
+
+import { Link } from 'react-router-dom'
+import { WhatsAppButton } from '../ui/WhatsAppButton'
+import { business } from '../../data/business'
+
+const footerLinks = [
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Services', to: '/services' },
+  { label: 'Projects', to: '/projects' },
+  { label: 'Contact', to: '/contact' },
+  { label: 'Privacy Policy', to: '/privacy' },
+]
+
+export function Footer() {
+  return (
+    <footer className="border-t border-[var(--color-border)] bg-[var(--color-primary)] text-[var(--color-primary-foreground)]">
+      <div className="px-4 py-12 lg:px-8 lg:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          {/* WhatsApp CTA column */}
+          <div className="lg:col-span-4">
+            <span className="font-bold text-xl tracking-tight">
+              {business.name}
+            </span>
+            <p className="mt-2 text-[var(--color-muted)]/70 text-sm leading-relaxed">
+              {business.description}. Serving
+              {business.serviceAreas.join(', ')}.
+            </p>
+            <WhatsAppButton
+              context=""
+              label="Chat on WhatsApp"
+              variant="primary"
+              size="lg"
+              className="mt-4 w-full"
+            />
+            <p className="mt-6 text-xs text-[var(--color-muted)]/50">
+              {business.phone} • {business.email}
+            </p>
+          </div>
+
+          {/* Contact column */}
+          <div className="lg:col-span-4">
+            <h3 className="text-sm font-semibold uppercase tracking-wider mb-4">
+              Office
+            </h3>
+            <ul className="space-y-2 text-sm text-[var(--color-muted)]/70">
+              <li className="flex items-start gap-2">
+                <span className="shrink-0 mt-0.5">&#9742;</span>
+                <span>{business.phone}</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="shrink-0 mt-0.5">&#9993;</span>
+                <a
+                  href={`mailto:${business.email}`}
+                  className="hover:underline"
+                >
+                  {business.email}
+                </a>
+              </li>
+              <li className="max-w-xs">
+                {business.address}
+              </li>
+            </ul>
+          </div>
+
+          {/* Quick links column */}
+          <div className="lg:col-span-4">
+            <h3 className="text-sm font-semibold uppercase tracking-wider mb-4">
+              Quick links
+            </h3>
+            <ul className="space-y-2">
+              {footerLinks.map((link) => (
+                <li key={link.to}>
+                  <Link
+                    to={link.to}
+                    className="text-sm text-[var(--color-muted)]/70 hover:text-[var(--color-accent)] hover:underline transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 border-t border-[var(--color-muted)]/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[var(--color-muted)]/50">
+          <p>
+            {business.name}. {business.city}.
+          </p>
+          <p>© {new Date().getFullYear()} {business.name}. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
