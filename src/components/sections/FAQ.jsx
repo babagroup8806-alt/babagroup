@@ -18,7 +18,7 @@ export function FAQ() {
             Frequently asked questions
           </h2>
           <p className="mt-4 text-[var(--color-muted)]">
-            Anything else? WhatsApp us directly.
+            Have another question? Call or WhatsApp our team.
           </p>
         </div>
 

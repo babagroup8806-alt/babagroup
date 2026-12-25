@@ -5,6 +5,7 @@
 import { Head, BusinessSchema } from '../components/ui/Head'
 import { services } from '../data/services'
 import { WhatsAppButton } from '../components/ui/WhatsAppButton'
+import { SiteHighlights } from '../components/sections/SiteHighlights'
 import { FaBuilding, FaHammer, FaPalette, FaKey } from 'react-icons/fa'
 
 const serviceIcons = [FaBuilding, FaHammer, FaPalette, FaKey]
@@ -19,6 +20,7 @@ export default function Services() {
       />
       <BusinessSchema />
       <main className="relative">
+        <SiteHighlights />
         <section className="px-4 py-16 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h1 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">

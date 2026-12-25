@@ -4,6 +4,7 @@
 
 import { Head, BusinessSchema } from '../components/ui/Head'
 import { Hero } from '../components/sections/Hero'
+import { SiteHighlights } from '../components/sections/SiteHighlights'
 import { BusinessStats } from '../components/sections/BusinessStats'
 import { ServicesOverview } from '../components/sections/ServicesOverview'
 import { FeaturedProjects } from '../components/sections/FeaturedProjects'
@@ -24,6 +25,7 @@ export default function Home() {
       <BusinessSchema />
       <main className="relative">
         <Hero />
+        <SiteHighlights />
         <BusinessStats />
         <ServicesOverview />
         <FeaturedProjects />

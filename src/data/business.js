@@ -36,9 +36,9 @@ export const business = {
   // Target clients
   targetClients: ["Homeowners", "Developers", "Businesses"],
   stats: [
-    { number: "15+", label: "Years Experience" },
+    { number: "8+", label: "Years of Experience" },
     { number: "120+", label: "Projects Completed" },
-    { number: "80+", label: "Happy Clients" },
+    { number: "80+", label: "Clients Served" },
     { number: "25", label: "Team Members" },
   ],
   // Registrations / licences — not supplied, mark as placeholder

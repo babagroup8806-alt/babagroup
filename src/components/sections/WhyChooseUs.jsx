@@ -6,20 +6,20 @@ import { FaCheckCircle as CheckCircleIcon } from 'react-icons/fa'
 
 const reasons = [
   {
-    title: 'Site-first planning',
-    body: 'We assess the site and agree the project scope before work begins.',
+    title: 'Start with your site',
+    body: 'We visit the site and discuss the work you need before planning the job.',
   },
   {
-    title: 'Stage-by-stage checks',
-    body: 'Quality checks are built into the construction process through to handover.',
+    title: 'Review work as it progresses',
+    body: 'We check progress at each stage and discuss what comes next.',
   },
   {
-    title: 'Clear estimates',
-    body: 'Scope, materials, budget and timing are discussed before execution.',
+    title: 'Discuss the details first',
+    body: 'We talk about the work, materials, estimate and expected timing before starting.',
   },
   {
-    title: 'Coordinated delivery',
-    body: 'A single point of contact helps carry the project from planning to completion.',
+    title: 'Stay in touch',
+    body: 'You can speak with our team about progress, questions and next steps.',
   },
 ]
 
@@ -29,10 +29,10 @@ export function WhyChooseUs() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">
-            A disciplined approach to construction
+            What to expect when you work with us
           </h2>
           <p className="mt-4 text-[var(--color-muted)]">
-            Clear scope, considered planning and consistent oversight at every stage.
+            We talk through the work and your expectations before construction begins.
           </p>
         </div>
 

@@ -3,11 +3,11 @@
 ------------------------------------------------------------------ */
 
 const steps = [
-  { title: 'Consultation', body: 'Confirm project requirements, priorities and budget.' },
-  { title: 'Site assessment', body: 'Review the property and define the work scope.' },
-  { title: 'Plan & estimate', body: 'Agree the plan, materials, estimate and timeline.' },
-  { title: 'Construction', body: 'Coordinate the work and check progress by stage.' },
-  { title: 'Inspection & handover', body: 'Complete final checks and hand over the project.' },
+  { title: 'Tell us about your project', body: 'We discuss what you want to build, your priorities and your budget.' },
+  { title: 'Visit the site', body: 'We look at the site and talk through the work it needs.' },
+  { title: 'Plan and estimate', body: 'We discuss the work, materials, estimate and expected timing.' },
+  { title: 'Do the work', body: 'Our team coordinates the agreed work and checks progress by stage.' },
+  { title: 'Final checks and handover', body: 'We review the finished work with you and complete the handover.' },
 ]
 
 export function WorkProcess() {
@@ -16,13 +16,13 @@ export function WorkProcess() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-14">
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">
-            Project methodology
+            How it works
           </p>
           <h2 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">
-            A clear sequence from assessment to handover
+            The steps from first discussion to handover
           </h2>
           <p className="mt-4 text-[var(--color-muted)]">
-            Each stage has a defined scope, next step and point of review.
+            We discuss the plan with you before work begins and keep you informed as it moves forward.
           </p>
         </div>
 

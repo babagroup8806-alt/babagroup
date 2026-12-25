@@ -2,89 +2,150 @@
    Hero section with headline, WhatsApp CTA and site-visit/quote CTA.
 ------------------------------------------------------------------ */
 
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { FaArrowRight as ArrowRightIcon } from 'react-icons/fa'
+import {
+  FaArrowLeft as ArrowLeftIcon,
+  FaArrowRight as ArrowRightIcon,
+} from 'react-icons/fa'
 import { motion } from 'framer-motion'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { business } from '../../data/business'
-import constructionStage from '../../assets/portfolio/house-construction-stage.jpeg'
+import { portfolioPhotos } from '../../data/portfolioPhotos'
+import heroBackground from '../../assets/background-home-page.png'
 
 export function Hero() {
+  const [activePhotoIndex, setActivePhotoIndex] = useState(0)
+  const [isHovered, setIsHovered] = useState(false)
+  const [isFocused, setIsFocused] = useState(false)
+  const activePhoto = portfolioPhotos[activePhotoIndex]
+
+  useEffect(() => {
+    if (isHovered || isFocused) return undefined
+
+    const intervalId = window.setInterval(() => {
+      setActivePhotoIndex((index) => (index + 1) % portfolioPhotos.length)
+    }, 5000)
+
+    return () => window.clearInterval(intervalId)
+  }, [isHovered, isFocused])
+
+  const showPreviousPhoto = () => {
+    setActivePhotoIndex(
+      (index) => (index - 1 + portfolioPhotos.length) % portfolioPhotos.length,
+    )
+  }
+
+  const showNextPhoto = () => {
+    setActivePhotoIndex((index) => (index + 1) % portfolioPhotos.length)
+  }
+
   return (
-    <section className="bg-[var(--color-background)] px-4 py-14 lg:px-8 lg:py-20">
+    <section
+      className="relative isolate min-h-[620px] overflow-hidden bg-cover bg-center px-4 py-16 lg:px-8 lg:min-h-[680px] lg:py-24"
+      style={{ backgroundImage: `url(${heroBackground})` }}
+    >
+      <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(7,24,38,0.88)_0%,rgba(7,24,38,0.72)_48%,rgba(7,24,38,0.18)_100%)]" />
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.55 }}
-        className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14"
+        className="mx-auto grid min-h-[488px] max-w-7xl items-center gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-8 lg:min-h-[520px] lg:gap-14"
       >
-        <div className="max-w-2xl">
-          <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-primary)]">
-            <span className="h-px w-8 bg-[var(--color-accent)]" />
-            Civil engineering & construction
+        <div className="max-w-2xl rounded-lg bg-[#071826]/45 px-0 py-2 sm:px-2">
+          <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-white">
+            <span className="h-px w-8 bg-[#e7b85b]" />
+            Construction in Paithan and nearby areas
           </p>
-          <h1 className="text-4xl font-bold leading-[1.12] tracking-tight text-[var(--color-foreground)] sm:text-5xl lg:text-6xl">
-            Building with care,
-            <span className="block text-[var(--color-primary)]">
-              from site to handover.
+          <h1 className="text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Planning a home or business space?
+            <span className="block text-[#f3c96b]">
+              Let’s talk through your project.
             </span>
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--color-muted)] sm:text-lg">
-            Residential and commercial construction, renovation and turnkey
-            projects—planned around your site, scope and budget. Serving{' '}
-            {business.serviceAreas.slice(0, 3).join(', ')} and nearby areas.
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
+            Baba Construction works on new builds, renovations, interiors and
+            commercial projects. Tell us where your site is and what you have in
+            mind. We’ll discuss the work, estimate and next steps with you.
           </p>
 
-          <div className="mt-6 border-l-2 border-[var(--color-accent)] pl-4 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-muted-foreground)]">
-            Site assessment <span className="px-2 text-[var(--color-accent)]">·</span>
-            Structural work <span className="px-2 text-[var(--color-accent)]">·</span>
-            Handover
+          <div className="mt-6 border-l-2 border-[#e7b85b] pl-4 text-xs font-semibold uppercase tracking-[0.12em] text-white/80">
+            Site visit <span className="px-2 text-[#e7b85b]">·</span>
+            Agree the work <span className="px-2 text-[#e7b85b]">·</span>
+            Build and handover
           </div>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <WhatsAppButton
               context="new project enquiry"
-              label="Discuss your project"
+              label="Talk about your project"
               variant="accent"
               size="lg"
               className="w-full sm:w-auto"
             />
             <Link
               to="/contact"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-[var(--color-border)] bg-[var(--color-background)] px-6 py-3 text-base font-medium text-[var(--color-primary)] transition-colors hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-white/50 bg-white/10 px-6 py-3 text-base font-medium text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-[#071826] sm:w-auto"
             >
               Request a site visit <ArrowRightIcon size={18} />
             </Link>
           </div>
 
-          <div className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[var(--color-muted)]">
-            <a href={`tel:${business.phone}`} className="hover:text-[var(--color-primary)]">
+          <div className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-white/80">
+            <a href={`tel:${business.phone}`} className="hover:text-white">
               {business.phone}
             </a>
             <span aria-hidden="true">·</span>
-            <a href={`mailto:${business.email}`} className="hover:text-[var(--color-primary)]">
+            <a href={`mailto:${business.email}`} className="hover:text-white">
               {business.email}
             </a>
           </div>
         </div>
 
-        <figure className="relative aspect-[4/3] overflow-hidden rounded-lg border border-[var(--color-border)] bg-[var(--color-border)] shadow-xl lg:aspect-[5/4]">
+        <figure
+          className="relative mx-auto aspect-[4/3] w-full max-w-xl overflow-hidden rounded-xl border border-white/30 bg-[#071826]/30 shadow-2xl md:mx-0 md:justify-self-end"
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+          onFocusCapture={() => setIsFocused(true)}
+          onBlurCapture={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget)) {
+              setIsFocused(false)
+            }
+          }}
+        >
           <img
-            src={constructionStage}
-            alt="Residential home under construction with scaffolding"
+            key={activePhoto.src}
+            src={activePhoto.src}
+            alt={activePhoto.alt}
             fetchPriority="high"
             className="absolute inset-0 h-full w-full object-cover"
           />
-          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#142f45]/90 via-[#142f45]/50 to-transparent px-5 pb-5 pt-16 sm:px-7 sm:pb-7">
+          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#071826]/90 via-[#071826]/45 to-transparent px-5 pb-5 pt-16 sm:px-7 sm:pb-7">
             <figcaption className="text-sm font-semibold text-white sm:text-base">
-              Residential construction in progress
+              {activePhoto.caption}
             </figcaption>
             <p className="mt-1 text-xs text-white/75">
               Baba Construction · Paithan MIDC
             </p>
           </div>
-          <span className="absolute left-5 top-5 rounded bg-white/95 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--color-primary)] shadow-sm sm:left-7 sm:top-7">
-            Site work
+          <button
+            type="button"
+            onClick={showPreviousPhoto}
+            aria-label="Show previous project image"
+            className="absolute left-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#071826]/75 text-white shadow transition-colors hover:bg-[#071826] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            <ArrowLeftIcon aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            onClick={showNextPhoto}
+            aria-label="Show next project image"
+            className="absolute right-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#071826]/75 text-white shadow transition-colors hover:bg-[#071826] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            <ArrowRightIcon aria-hidden="true" />
+          </button>
+          <span className="absolute right-4 top-4 rounded-full bg-[#071826]/75 px-3 py-1 text-xs font-semibold text-white">
+            {activePhotoIndex + 1} / {portfolioPhotos.length}
           </span>
         </figure>
       </motion.div>

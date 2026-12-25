@@ -13,7 +13,7 @@ export const services = [
     id: "new-construction",
     name: "New Construction",
     summary:
-      "Ground-up residential and commercial buildings, from foundation to handover.",
+      "Build a home or commercial space from the foundation through to handover.",
     image: constructionStage,
     imageAlt: 'Residential home under construction with scaffolding',
     scope: [
@@ -39,7 +39,7 @@ export const services = [
     id: "renovation",
     name: "Renovation",
     summary:
-      "Remodelling, repairs and upgrades for existing homes and commercial spaces.",
+      "Repair or update an existing home or commercial space to better suit your needs.",
     scope: [
       "Room remodelling (kitchen, bathroom, bedroom)",
       "Repair of cracks, seepage and structural damage",
@@ -62,7 +62,7 @@ export const services = [
     id: "interiors",
     name: "Interiors",
     summary:
-      "Interior design and execution for homes, offices and commercial interiors.",
+      "Plan and complete interiors for homes, offices and commercial spaces.",
     image: homeDesignPresentation,
     imageAlt: 'Baba Group team presenting a home design to a client',
     scope: [
@@ -87,7 +87,7 @@ export const services = [
     id: "turnkey",
     name: "Turnkey Projects",
     summary:
-      "End-to-end project delivery — design, approvals, construction and handover, ready to occupy.",
+      "One team to coordinate design, approvals, construction and finishing through handover.",
     image: familyHandover,
     imageAlt: 'Family at the entrance of a completed home',
     scope: [

@@ -15,14 +15,14 @@ export function ServicesOverview() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-12 max-w-3xl">
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">
-            Civil engineering & construction
+            Our services
           </p>
           <h2 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">
-            Practical solutions for every stage of a build
+            What can we help you build?
           </h2>
           <p className="mt-4 leading-relaxed text-[var(--color-muted)]">
-            From site assessment and structural work to renovation, interiors
-            and handover, our services support residential and commercial projects.
+            We work on homes and commercial spaces. Tell us what you are
+            planning, and we can talk through the work, your site and your budget.
           </p>
         </div>
 

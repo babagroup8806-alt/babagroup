@@ -10,9 +10,9 @@ import projectLaunch from '../../assets/brand/baba-holding.jpeg'
 import { portfolioPhotos } from '../../data/portfolioPhotos'
 
 const capabilities = [
-  { title: 'Residential construction', text: 'From independent homes to renovations and extensions.', icon: FaHome, to: '/services/new-construction' },
-  { title: 'Commercial spaces', text: 'Practical, durable spaces planned for business needs.', icon: FaDraftingCompass, to: '/services/new-construction' },
-  { title: 'Renovation & interiors', text: 'Thoughtful upgrades for existing homes and workplaces.', icon: FaTools, to: '/services' },
+  { title: 'Build a home', text: 'Discuss a new home, extension or residential building with our team.', icon: FaHome, to: '/services/new-construction' },
+  { title: 'Build a business space', text: 'Plan a commercial building around your site and requirements.', icon: FaDraftingCompass, to: '/services/new-construction' },
+  { title: 'Update an existing space', text: 'Ask us about renovation work and interiors for homes or workplaces.', icon: FaTools, to: '/services' },
 ]
 
 export function FeaturedProjects() {
@@ -21,10 +21,10 @@ export function FeaturedProjects() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-[var(--color-foreground)]">
-            Project capabilities
+            Our work
           </h2>
           <p className="mt-4 text-[var(--color-muted)]">
-            Planned around your site, timeline and budget — from the first consultation to handover.
+            Browse photos shared by our team and learn about a current Baba Group project.
           </p>
         </div>
 
@@ -51,7 +51,7 @@ export function FeaturedProjects() {
               <span className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">Featured development</span>
               <h3 className="text-2xl font-bold text-[var(--color-foreground)]">Baba Group Premium Row Houses</h3>
               <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
-                Modern row houses in Paithan MIDC with practical planning and complete community infrastructure.
+                A row-house development in Paithan MIDC. Contact us for current project details.
               </p>
               <Link to="/projects/baba-group-premium-row-houses" className="mt-5 inline-flex w-fit text-sm font-semibold text-[var(--color-accent)] hover:underline">
                 View development →
@@ -78,8 +78,8 @@ export function FeaturedProjects() {
         <div className="mt-14">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div>
-              <h3 className="text-2xl font-bold text-[var(--color-foreground)]">From construction to handover</h3>
-              <p className="mt-1 text-sm text-[var(--color-muted)]">A look at the homes and moments shared by Baba Group.</p>
+              <h3 className="text-2xl font-bold text-[var(--color-foreground)]">Photos of our work</h3>
+              <p className="mt-1 text-sm text-[var(--color-muted)]">Construction progress, completed homes and handovers shared by Baba Group.</p>
             </div>
             <Link to="/projects/residential-construction-and-handover" className="text-sm font-semibold text-[var(--color-accent)] hover:underline">
               View all photos →
