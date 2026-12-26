@@ -105,7 +105,14 @@ export function Footer() {
           <p>
             {business.name}. {business.city}.
           </p>
-          <p>© {new Date().getFullYear()} {business.name}. All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} {business.name}. All rights reserved.
+            {' '}
+            <span aria-hidden="true">·</span>{' '}
+            Build: <time dateTime={import.meta.env.VITE_BUILD_TIMESTAMP}>
+              {new Date(import.meta.env.VITE_BUILD_TIMESTAMP).toLocaleString()}
+            </time>
+          </p>
         </div>
       </div>
     </footer>
