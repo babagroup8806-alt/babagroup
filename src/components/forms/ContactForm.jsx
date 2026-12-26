@@ -154,7 +154,7 @@ export default function ContactForm({ className = '' }) {
             aria-describedby={errors.name ? 'name-error' : undefined}
           />
           {errors.name && (
-            <p id="name-error" className="text-[var(--color-accent)] text-sm">{errors.name}</p>
+            <p id="name-error" className="text-[var(--color-error)] text-sm">{errors.name}</p>
           )}
         </div>
 
@@ -173,7 +173,7 @@ export default function ContactForm({ className = '' }) {
             aria-describedby={errors.phone ? 'phone-error' : undefined}
           />
           {errors.phone && (
-            <p id="phone-error" className="text-[var(--color-accent)] text-sm">{errors.phone}</p>
+            <p id="phone-error" className="text-[var(--color-error)] text-sm">{errors.phone}</p>
           )}
         </div>
       </div>
@@ -194,7 +194,7 @@ export default function ContactForm({ className = '' }) {
           aria-describedby={errors.email ? 'email-error' : undefined}
         />
         {errors.email && (
-          <p id="email-error" className="text-[var(--color-accent)] text-sm">{errors.email}</p>
+          <p id="email-error" className="text-[var(--color-error)] text-sm">{errors.email}</p>
         )}
       </div>
 
@@ -218,7 +218,7 @@ export default function ContactForm({ className = '' }) {
             ))}
           </select>
           {errors.projectType && (
-            <p className="text-[var(--color-accent)] text-sm">{errors.projectType}</p>
+            <p className="text-[var(--color-error)] text-sm">{errors.projectType}</p>
           )}
         </div>
 
@@ -257,7 +257,7 @@ export default function ContactForm({ className = '' }) {
           aria-describedby={errors.location ? 'location-error' : undefined}
         />
         {errors.location && (
-          <p id="location-error" className="text-[var(--color-accent)] text-sm">{errors.location}</p>
+          <p id="location-error" className="text-[var(--color-error)] text-sm">{errors.location}</p>
         )}
       </div>
 
@@ -276,7 +276,7 @@ export default function ContactForm({ className = '' }) {
           aria-describedby={errors.message ? 'message-error' : undefined}
         />
         {errors.message && (
-          <p id="message-error" className="text-[var(--color-accent)] text-sm">{errors.message}</p>
+          <p id="message-error" className="text-[var(--color-error)] text-sm">{errors.message}</p>
         )}
       </div>
 

@@ -101,7 +101,7 @@ export default function Contact() {
                       </div>
                     </li>
                     <li className="flex items-start gap-4">
-                      <div className="shrink-0 w-10 h-10 rounded-lg bg-[#25D366] text-white flex items-center justify-center mt-0.5">
+                      <div className="shrink-0 w-10 h-10 rounded-lg bg-[#117a45] text-white flex items-center justify-center mt-0.5">
                         &#128241;
                       </div>
                       <div>
@@ -110,7 +110,7 @@ export default function Contact() {
                           href={`https://wa.me/${business.whatsapp}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-[#25D366] hover:text-[#20ba5a] hover:underline text-sm font-medium"
+                          className="text-[#117a45] hover:text-[#0d653a] hover:underline text-sm font-medium"
                         >
                           {business.whatsappDisplay}
                         </a>

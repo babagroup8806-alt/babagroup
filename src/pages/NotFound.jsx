@@ -12,7 +12,7 @@ export default function NotFound() {
       <main className="relative">
         <section className="px-4 py-20 lg:px-8">
           <div className="max-w-2xl mx-auto text-center">
-            <div className="text-6xl font-bold text-[var(--color-primary)] mb-4">
+            <div className="text-6xl font-bold text-[var(--color-accent)] mb-4">
               404
             </div>
             <h1 className="text-2xl font-bold text-[var(--color-foreground)] mb-4">

@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
-   Floating WhatsApp button (bottom-right, #25D366) shown on every page.
+   Floating WhatsApp button shown on every page.
 ------------------------------------------------------------------ */
 
 import { WhatsAppButton } from '../ui/WhatsAppButton'

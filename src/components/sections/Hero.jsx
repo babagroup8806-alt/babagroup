@@ -62,12 +62,12 @@ export function Hero() {
       >
         <div className="max-w-2xl rounded-lg bg-[#071826]/45 px-0 py-2 sm:px-2">
           <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-white">
-            <span className="h-px w-8 bg-[#e7b85b]" />
+            <span className="h-px w-8 bg-[var(--color-accent-on-primary)]" />
             Construction in Paithan and nearby areas
           </p>
           <h1 className="text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
             Planning a home or business space?
-            <span className="block text-[#f3c96b]">
+            <span className="block text-[var(--color-accent-on-primary)]">
               Let’s talk through your project.
             </span>
           </h1>
@@ -77,9 +77,9 @@ export function Hero() {
             mind. We’ll discuss the work, estimate and next steps with you.
           </p>
 
-          <div className="mt-6 border-l-2 border-[#e7b85b] pl-4 text-xs font-semibold uppercase tracking-[0.12em] text-white/80">
-            Site visit <span className="px-2 text-[#e7b85b]">·</span>
-            Agree the work <span className="px-2 text-[#e7b85b]">·</span>
+          <div className="mt-6 border-l-2 border-[var(--color-accent-on-primary)] pl-4 text-xs font-semibold uppercase tracking-[0.12em] text-white/80">
+            Site visit <span className="px-2 text-[var(--color-accent-on-primary)]">·</span>
+            Agree the work <span className="px-2 text-[var(--color-accent-on-primary)]">·</span>
             Build and handover
           </div>
 
@@ -99,7 +99,7 @@ export function Hero() {
                     onClick={() => setSelectedProjectType(projectType)}
                     className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
                       isSelected
-                        ? 'border-[#f3c96b] bg-[#f3c96b] text-[#071826]'
+                        ? 'border-[var(--color-accent-on-primary)] bg-[var(--color-accent-on-primary)] text-[#071826]'
                         : 'border-white/40 bg-white/10 text-white hover:border-white hover:bg-white/20'
                     }`}
                   >

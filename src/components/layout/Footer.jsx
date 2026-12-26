@@ -35,7 +35,7 @@ export function Footer() {
                 {business.name}
               </span>
             </div>
-            <p className="mt-2 text-[var(--color-muted)]/70 text-sm leading-relaxed">
+            <p className="mt-2 text-white/75 text-sm leading-relaxed">
               {business.description}. Serving {business.serviceAreas.join(', ')}.
             </p>
             <WhatsAppButton
@@ -45,7 +45,7 @@ export function Footer() {
               size="lg"
               className="mt-4 w-full"
             />
-            <p className="mt-6 text-xs text-[var(--color-muted)]/50">
+            <p className="mt-6 text-xs text-white/65">
               {business.phone} • {business.email}
             </p>
           </div>
@@ -55,7 +55,7 @@ export function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider mb-4">
               Office
             </h3>
-            <ul className="space-y-2 text-sm text-[var(--color-muted)]/70">
+            <ul className="space-y-2 text-sm text-white/75">
               <li className="flex items-start gap-2">
                 <span className="shrink-0 mt-0.5">&#9742;</span>
                 <span>{business.phone}</span>
@@ -91,7 +91,7 @@ export function Footer() {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="text-sm text-[var(--color-muted)]/70 hover:text-[var(--color-accent)] hover:underline transition-colors"
+                    className="text-sm text-white/75 hover:text-[var(--color-accent-on-primary)] hover:underline transition-colors"
                   >
                     {link.label}
                   </Link>
@@ -101,7 +101,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-[var(--color-muted)]/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[var(--color-muted)]/50">
+        <div className="mt-12 border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/65">
           <p>
             {business.name}. {business.city}.
           </p>

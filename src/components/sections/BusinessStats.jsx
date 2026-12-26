@@ -15,7 +15,7 @@ export function BusinessStats() {
             <dt className="mt-1 text-xs font-medium uppercase tracking-[0.1em] text-white/70">
               {label}
             </dt>
-            <dd className="text-3xl font-bold tracking-tight text-[var(--color-accent)]">
+            <dd className="text-3xl font-bold tracking-tight text-[var(--color-accent-on-primary)]">
               {number}
             </dd>
           </div>

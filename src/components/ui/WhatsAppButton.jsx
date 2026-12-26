@@ -34,7 +34,7 @@ export function WhatsAppButton({
 
   const variants = {
     primary:
-      'bg-[#25D366] text-[#ffffff] hover:bg-[#20ba5a] focus-visible:outline-[#25D366]',
+      'bg-[#117a45] text-white hover:bg-[#0d653a] focus-visible:outline-[#117a45]',
     outline:
       'border border-[var(--color-border)] bg-transparent text-[var(--color-foreground)] hover:bg-[var(--color-primary-hover)] hover:text-[var(--color-primary-foreground)] focus-visible:outline-[var(--color-primary)]',
     ghost:

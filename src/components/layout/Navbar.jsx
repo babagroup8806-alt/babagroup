@@ -28,7 +28,7 @@ export function Navbar() {
   }
 
   return (
-    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[#142f45]/95 text-white shadow-lg shadow-[#071826]/10 backdrop-blur-md">
+    <nav className="sticky top-0 z-40 border-b border-white/10 bg-[var(--color-primary)]/95 text-white shadow-lg shadow-[#071826]/10 backdrop-blur-md">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center gap-5 px-4 lg:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-2" aria-label={`${business.name} home`}>
           <img
@@ -53,9 +53,9 @@ export function Navbar() {
               to={link.to}
               aria-current={isActive(link.to) ? 'page' : undefined}
               className={cn(
-                'rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-white/5 hover:text-[var(--color-accent)]',
+                'rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-white/5 hover:text-[var(--color-accent-on-primary)]',
                 isActive(link.to)
-                  ? 'bg-white/5 text-[var(--color-accent)] font-semibold'
+                  ? 'bg-white/5 text-[var(--color-accent-on-primary)] font-semibold'
                   : 'text-white/80'
               )}
             >
@@ -90,7 +90,7 @@ export function Navbar() {
 
       {/* Mobile menu panel */}
       {open && (
-        <div className="lg:hidden border-t border-white/10 bg-[#183b56]">
+        <div className="lg:hidden border-t border-white/10 bg-[var(--color-primary)]">
           <div className="px-4 py-4 space-y-2">
             <ThemeToggle className="w-full justify-start bg-white/10 text-white hover:bg-white/20" />
             {links.map((link) => (
@@ -101,7 +101,7 @@ export function Navbar() {
                 className={cn(
                   'block rounded-md px-4 py-3 text-sm font-medium transition-colors',
                   isActive(link.to)
-                    ? 'bg-white/10 text-[var(--color-accent)] font-semibold'
+                    ? 'bg-white/10 text-[var(--color-accent-on-primary)] font-semibold'
                     : 'text-white/80 hover:bg-white/5 hover:text-white'
                 )}
               >

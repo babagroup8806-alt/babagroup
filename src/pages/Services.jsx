@@ -42,7 +42,7 @@ export default function Services() {
                 className="border border-[var(--color-border)] rounded-xl p-6 flex flex-col hover:border-[var(--color-accent)]/50 transition-colors"
               >
                 <div className="flex items-start gap-3 mb-4">
-                  <span className="shrink-0 w-9 h-9 rounded-lg bg-[var(--color-primary)]/10 text-[var(--color-primary)] flex items-center justify-center">
+                  <span className="shrink-0 w-9 h-9 rounded-lg bg-[var(--color-accent)]/10 text-[var(--color-accent)] flex items-center justify-center">
                     <Icon size={18} />
                   </span>
                   <div>

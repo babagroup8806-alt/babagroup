@@ -17,7 +17,7 @@ export function SiteHighlights() {
     <section aria-label="Services and featured project">
       <div className="bg-[var(--color-primary)] text-[var(--color-primary-foreground)]">
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 lg:px-8">
-          <span className="hidden shrink-0 text-xs font-bold uppercase tracking-wider text-[var(--color-accent)] sm:block">
+          <span className="hidden shrink-0 text-xs font-bold uppercase tracking-wider text-[var(--color-accent-on-primary)] sm:block">
             Our services
           </span>
           <p className="sr-only">{tickerItems.join(', ')}</p>
@@ -32,7 +32,7 @@ export function SiteHighlights() {
                       className="flex shrink-0 items-center gap-3 text-sm font-semibold"
                       key={item}
                     >
-                      <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent)]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent-on-primary)]" />
                       {item}
                     </li>
                   ))}
@@ -68,7 +68,7 @@ export function SiteHighlights() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link
               to="/projects/baba-group-premium-row-houses"
-              className="inline-flex items-center justify-center gap-2 rounded-md border border-[var(--color-border)] px-5 py-3 text-sm font-semibold text-[var(--color-primary)] transition-colors hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-[var(--color-primary-foreground)]"
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-[var(--color-border)] px-5 py-3 text-sm font-semibold text-[var(--color-foreground)] transition-colors hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-[var(--color-primary-foreground)]"
             >
               View project <ArrowRightIcon aria-hidden="true" />
             </Link>

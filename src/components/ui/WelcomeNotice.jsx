@@ -49,9 +49,9 @@ export function WelcomeNotice() {
         alt=""
         width="80"
         height="80"
-        className="mx-auto mb-4 h-20 w-20 rounded-full bg-white p-2 object-contain shadow-[0_0_32px_rgba(231,184,91,0.22)]"
+        className="mx-auto mb-4 h-20 w-20 rounded-full bg-white p-2 object-contain shadow-[0_0_32px_rgba(231,188,105,0.2)]"
       />
-      <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-[#e7b85b]">
+      <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-accent-on-primary)]">
         BABA CONSTRUCTION
       </p>
       <h1
@@ -72,13 +72,13 @@ export function WelcomeNotice() {
       <div className="mt-5 space-y-1 text-sm text-slate-300">
         <p>
           <span className="font-semibold text-white">Call us:</span>{' '}
-          <a className="underline decoration-white/40 underline-offset-4 hover:text-[#f3c96b]" href={`tel:${business.phone}`}>
+          <a className="underline decoration-white/40 underline-offset-4 hover:text-[var(--color-accent-on-primary)]" href={`tel:${business.phone}`}>
             {business.phone}
           </a>
         </p>
         <p>
           <span className="font-semibold text-white">Email:</span>{' '}
-          <a className="underline decoration-white/40 underline-offset-4 hover:text-[#f3c96b]" href={`mailto:${business.email}`}>
+          <a className="underline decoration-white/40 underline-offset-4 hover:text-[var(--color-accent-on-primary)]" href={`mailto:${business.email}`}>
             {business.email}
           </a>
         </p>
@@ -87,7 +87,7 @@ export function WelcomeNotice() {
         type="button"
         autoFocus
         onClick={acceptNotice}
-        className="mt-7 inline-flex min-h-12 items-center justify-center rounded-full bg-[#d7b76f] px-8 py-3 text-sm font-bold text-[#142f45] shadow-lg shadow-[#d7b76f]/20 transition-colors hover:bg-[#e6c982] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+        className="mt-7 inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-accent-on-primary)] px-8 py-3 text-sm font-bold text-[#142f45] shadow-lg transition-colors hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
       >
         I Agree &amp; Continue
       </button>
