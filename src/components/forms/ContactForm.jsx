@@ -9,7 +9,6 @@ import { Link } from 'react-router-dom'
 import { Button } from '../ui/Button'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { business } from '../../data/business'
-import { formspreeEndpoint } from '../../lib/config'
 
 const projectTypes = [
   'New construction',
@@ -43,7 +42,7 @@ export default function ContactForm({ className = '' }) {
     _hp: '',
   })
 
-  const endpoint = formspreeEndpoint
+  const endpoint = (import.meta.env.VITE_FORMSPREE_ENDPOINT || '').trim()
   const hasValidEndpoint = /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(
     endpoint,
   )
