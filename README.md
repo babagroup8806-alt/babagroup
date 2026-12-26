@@ -139,7 +139,12 @@ handle direct links:
 2. Cloudflare Dashboard → Pages → "Create a project" → connect GitHub repo.
 3. Framework preset: Vite  ·  Build command: `npm run build`
    ·  Build output directory: `dist`
-4. Add `VITE_FORMSPREE_ENDPOINT` in Settings → Environment variables.
+4. The repository includes `.env.production` with
+   `VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/mbgyqolw`. Vite uses this
+   file automatically for production builds. If you override the value in
+   Cloudflare Pages under **Settings → Environment variables**, add
+   `VITE_FORMSPREE_ENDPOINT` for both Production and Preview environments.
+   Redeploy after changing it because Vite embeds it at build time.
 5. Deploy; add custom domain in Pages → Domains.
 
 Both provide preview URLs for branches and HTTPS. After deploying, open the
