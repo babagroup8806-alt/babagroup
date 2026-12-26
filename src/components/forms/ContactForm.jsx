@@ -42,7 +42,10 @@ export default function ContactForm({ className = '' }) {
     _hp: '',
   })
 
-  const endpoint = (import.meta.env.VITE_FORMSPREE_ENDPOINT || '').trim()
+  const endpoint = (
+    import.meta.env.VITE_FORMSPREE_ENDPOINT ||
+    'https://formspree.io/f/mbgyqolw'
+  ).trim()
   const hasValidEndpoint = /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(
     endpoint,
   )
