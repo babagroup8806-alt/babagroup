@@ -18,7 +18,7 @@ with Netlify or Cloudflare Pages.
 | Target clients | Homeowners, developers, businesses |
 | WhatsApp | 918806206695 (click-to-chat: `https://wa.me/918806206695`) |
 | Phone | 8806206695 |
-| Email | babagroup8806@gmail.com |
+| Email | admin@babagroup.co.in |
 | Office | Balaji Complex, Above VM gym, Paithan MIDC, Chh. Sambhajinagar - 431148 |
 | Domain | `[PLACEHOLDER]` babagroup.com or default subdomain (not confirmed) |
 
@@ -81,13 +81,13 @@ The Formspree form ID is an endpoint identifier, not an email-service secret.
 To receive contact form enquiries by email:
 
 1. Create a Formspree account and a form at https://formspree.io/.
-2. Set the form's email notification recipient to `babagroup8806@gmail.com`
+2. Set the form's email notification recipient to `admin@babagroup.co.in`
    and complete any email verification Formspree requests.
 3. This project's Formspree endpoint is
-   `https://formspree.io/f/mbgyqolw`. It is set in the local `.env.local` file.
+   `https://formspree.io/f/moewyrpr`. It is set in the local `.env.local` file.
 4. In Vercel, open **Project Settings → Environment Variables** and add
    `VITE_FORMSPREE_ENDPOINT` with the value
-   `https://formspree.io/f/mbgyqolw`. Select **Production** (and **Preview**
+   `https://formspree.io/f/moewyrpr`. Select **Production** (and **Preview**
    if you want forms enabled on preview deployments), save, then redeploy.
    Vite embeds this value at build time, so changing it does not update an
    existing deployment.
@@ -140,7 +140,7 @@ handle direct links:
 3. Framework preset: Vite  ·  Build command: `npm run build`
    ·  Build output directory: `dist`
 4. The repository includes `.env.production` with
-   `VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/mbgyqolw`. Vite uses this
+   `VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/moewyrpr`. Vite uses this
    file automatically for production builds. If you override the value in
    Cloudflare Pages under **Settings → Environment variables**, add
    `VITE_FORMSPREE_ENDPOINT` for both Production and Preview environments.

@@ -17,7 +17,7 @@ export const business = {
   whatsapp: "918806206695",
   whatsappDisplay: "8806206695",
   phone: "8806206695",
-  email: "babagroup8806@gmail.com",
+  email: "admin@babagroup.co.in",
   address:
     "Balaji Complex, Above VM gym, Paithan MIDC, Chh. Sambhajinagar - 431148",
   addressLine1: "Balaji Complex, Above VM gym",
