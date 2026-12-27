@@ -4,6 +4,7 @@
 ------------------------------------------------------------------ */
 
 import { Link } from 'react-router-dom'
+import { FaFacebookF, FaInstagram } from 'react-icons/fa'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { business } from '../../data/business'
 
@@ -48,6 +49,31 @@ export function Footer() {
             <p className="mt-6 text-xs text-white/65">
               {business.phone} • {business.email}
             </p>
+            <div className="mt-6">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-white/65">
+                Follow our work
+              </p>
+              <div className="flex gap-3">
+                <a
+                  href={business.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit BABA CONSTRUCTION on Facebook"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white/80 transition-colors hover:border-[var(--color-accent-on-primary)] hover:bg-white/10 hover:text-[var(--color-accent-on-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent-on-primary)]"
+                >
+                  <FaFacebookF aria-hidden="true" />
+                </a>
+                <a
+                  href={business.social.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit BABA CONSTRUCTION on Instagram"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white/80 transition-colors hover:border-[var(--color-accent-on-primary)] hover:bg-white/10 hover:text-[var(--color-accent-on-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent-on-primary)]"
+                >
+                  <FaInstagram aria-hidden="true" />
+                </a>
+              </div>
+            </div>
           </div>
 
           {/* Contact column */}

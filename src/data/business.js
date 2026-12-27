@@ -18,6 +18,11 @@ export const business = {
   whatsappDisplay: "8806206695",
   phone: "8806206695",
   email: "admin@babagroup.co.in",
+  social: {
+    facebook: "https://www.facebook.com/share/1PrwdWp6fn/",
+    instagram:
+      "https://www.instagram.com/baba_construction31?knvt=cmltcTF6NG0zMzFv&utm_source=qr",
+  },
   address:
     "Balaji Complex, Above VM gym, Paithan MIDC, Chh. Sambhajinagar - 431148",
   addressLine1: "Balaji Complex, Above VM gym",

@@ -50,31 +50,32 @@ export function Hero() {
 
   return (
     <section
-      className="relative isolate min-h-[620px] overflow-hidden bg-cover bg-center px-4 py-16 lg:px-8 lg:min-h-[680px] lg:py-24"
+      className="relative isolate min-h-[660px] overflow-hidden bg-cover bg-center px-4 py-20 lg:px-8 lg:min-h-[720px] lg:py-28"
       style={{ backgroundImage: `url(${heroBackground})` }}
     >
-      <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(7,24,38,0.88)_0%,rgba(7,24,38,0.72)_48%,rgba(7,24,38,0.18)_100%)]" />
+      <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(7,24,38,0.94)_0%,rgba(7,24,38,0.78)_50%,rgba(7,24,38,0.28)_100%)]" />
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_18%_22%,rgba(183,134,67,0.18),transparent_38%)]" />
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.55 }}
-        className="mx-auto grid min-h-[488px] max-w-7xl items-center gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-8 lg:min-h-[520px] lg:gap-14"
+        className="mx-auto grid min-h-[488px] max-w-7xl items-center gap-12 md:grid-cols-[1.1fr_0.9fr] md:gap-8 lg:min-h-[520px] lg:gap-14"
       >
-        <div className="max-w-2xl rounded-lg bg-[#071826]/45 px-0 py-2 sm:px-2">
-          <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-white">
-            <span className="h-px w-8 bg-[var(--color-accent-on-primary)]" />
-            Construction in Paithan and nearby areas
+        <div className="max-w-2xl rounded-2xl border border-white/10 bg-[#071826]/35 px-5 py-6 shadow-2xl shadow-black/10 backdrop-blur-[2px] sm:px-7 sm:py-8">
+          <p className="mb-6 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-white/90">
+            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent-on-primary)] shadow-[0_0_12px_var(--color-accent-on-primary)]" />
+            Building across Paithan and nearby areas
           </p>
-          <h1 className="text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Planning a home or business space?
-            <span className="block text-[var(--color-accent-on-primary)]">
-              Let’s talk through your project.
+          <h1 className="font-heading text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            A place to call yours.
+            <span className="mt-2 block text-[var(--color-accent-on-primary)]">
+              Built with care, from the ground up.
             </span>
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
-            Baba Construction works on new builds, renovations, interiors and
-            commercial projects. Tell us where your site is and what you have in
-            mind. We’ll discuss the work, estimate and next steps with you.
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
+            From your first site visit to the final handover, we bring your
+            plans for a home or business space to life with thoughtful
+            construction, renovation and interior work.
           </p>
 
           <div className="mt-6 border-l-2 border-[var(--color-accent-on-primary)] pl-4 text-xs font-semibold uppercase tracking-[0.12em] text-white/80">
@@ -122,7 +123,7 @@ export function Hero() {
               to="/contact"
               className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-white/50 bg-white/10 px-6 py-3 text-base font-medium text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-[#071826] sm:w-auto"
             >
-              Request a site visit <ArrowRightIcon size={18} />
+              Request a site visit <ArrowRightIcon size={18} aria-hidden="true" />
             </Link>
           </div>
 
@@ -138,7 +139,7 @@ export function Hero() {
         </div>
 
         <figure
-          className="relative mx-auto aspect-[4/3] w-full max-w-xl overflow-hidden rounded-xl border border-white/30 bg-[#071826]/30 shadow-2xl md:mx-0 md:justify-self-end"
+          className="relative mx-auto aspect-[4/3] w-full max-w-xl overflow-hidden rounded-2xl border border-white/30 bg-[#071826]/30 shadow-[0_32px_90px_rgba(0,0,0,0.4)] ring-1 ring-white/10 md:mx-0 md:justify-self-end"
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
           onFocusCapture={() => setIsFocused(true)}

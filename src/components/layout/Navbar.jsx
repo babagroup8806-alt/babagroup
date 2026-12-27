@@ -4,7 +4,12 @@
 
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { FaBars as MenuIcon, FaTimes as XIcon } from 'react-icons/fa'
+import {
+  FaBars as MenuIcon,
+  FaEnvelope as EmailIcon,
+  FaPhoneAlt as PhoneIcon,
+  FaTimes as XIcon,
+} from 'react-icons/fa'
 import { WhatsAppButton } from '../ui/WhatsAppButton'
 import { ThemeToggle } from '../ui/ThemeToggle'
 import { business } from '../../data/business'
@@ -64,7 +69,24 @@ export function Navbar() {
           ))}
         </div>
 
-        <div className="ml-auto flex items-center gap-3">
+        <div className="ml-auto hidden flex-col gap-1 border-l border-white/15 pl-4 text-xs xl:flex">
+          <a
+            href={`tel:${business.phone}`}
+            className="inline-flex items-center gap-2 text-white/80 transition-colors hover:text-[var(--color-accent-on-primary)]"
+          >
+            <PhoneIcon aria-hidden="true" size={11} />
+            {business.phone}
+          </a>
+          <a
+            href={`mailto:${business.email}`}
+            className="inline-flex items-center gap-2 text-white/80 transition-colors hover:text-[var(--color-accent-on-primary)]"
+          >
+            <EmailIcon aria-hidden="true" size={11} />
+            {business.email}
+          </a>
+        </div>
+
+        <div className="flex items-center gap-3">
           <ThemeToggle className="hidden lg:block" />
           <WhatsAppButton
             context=""
@@ -108,6 +130,22 @@ export function Navbar() {
                 {link.label}
               </Link>
             ))}
+            <div className="mx-4 space-y-3 rounded-lg border border-white/10 bg-white/5 px-4 py-3">
+              <a
+                href={`tel:${business.phone}`}
+                className="flex items-center gap-3 text-sm text-white/85 transition-colors hover:text-[var(--color-accent-on-primary)]"
+              >
+                <PhoneIcon aria-hidden="true" />
+                {business.phone}
+              </a>
+              <a
+                href={`mailto:${business.email}`}
+                className="flex items-center gap-3 text-sm text-white/85 transition-colors hover:text-[var(--color-accent-on-primary)]"
+              >
+                <EmailIcon aria-hidden="true" />
+                {business.email}
+              </a>
+            </div>
             <div className="px-4 py-3">
               <WhatsAppButton
                 context=""

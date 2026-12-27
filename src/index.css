@@ -5,23 +5,23 @@
 -------------------------------------------------------------- */
 
 @theme {
-  --color-background: #f6f5f1;
-  --color-foreground: #1e2b36;
+  --color-background: #f7f5f0;
+  --color-foreground: #1c2a31;
 
-  --color-muted: #5f6c75;
-  --color-muted-foreground: #586872;
+  --color-muted: #5d6a6f;
+  --color-muted-foreground: #66747a;
 
-  --color-border: #d9dfdf;
-  --color-border-hover: #b9c5c8;
+  --color-border: #e2ded5;
+  --color-border-hover: #c7bda9;
 
-  --color-primary: #17394f;
-  --color-primary-hover: #244b62;
+  --color-primary: #142f3d;
+  --color-primary-hover: #1d4352;
   --color-primary-foreground: #ffffff;
 
-  --color-accent: #925718;
-  --color-accent-hover: #7a4814;
+  --color-accent: #92632d;
+  --color-accent-hover: #795125;
   --color-accent-foreground: #ffffff;
-  --color-accent-on-primary: #e7bc69;
+  --color-accent-on-primary: #e7c486;
 
   --color-success: #15803d;
   --color-success-foreground: #ffffff;
@@ -30,9 +30,9 @@
   --font-sans: ui-sans-serif, system-ui, -apple-system,
     BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
     "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-  --font-heading: var(--font-sans);
+  --font-heading: Georgia, "Times New Roman", serif;
 
-  --radius: 0.375rem;
+  --radius: 0.625rem;
 
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
@@ -40,8 +40,24 @@
   --breakpoint-xl: 1280px;
 }
 
+.dark body {
+  background: var(--color-background);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.025em;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
 .dark {
-  --color-background: #101820;
+  --color-background: #101a20;
   --color-foreground: #e7edf1;
 
   --color-muted: #9caab5;
@@ -50,12 +66,12 @@
   --color-border: #2d3b46;
   --color-border-hover: #465866;
 
-  --color-primary: #1a3649;
-  --color-primary-hover: #254a61;
+  --color-primary: #142f3d;
+  --color-primary-hover: #1d4352;
   --color-primary-foreground: #f6f8f9;
 
-  --color-accent: #e7bc69;
-  --color-accent-hover: #f0cc82;
+  --color-accent: #e7c486;
+  --color-accent-hover: #f0d39c;
   --color-accent-foreground: #1a2a35;
   --color-accent-on-primary: #e7bc69;
 
@@ -73,9 +89,9 @@ body {
   color: var(--color-foreground);
   background: var(--color-background);
   font-family: var(--font-sans);
-  font-size: 18px;
-  line-height: 1.6;
-  letter-spacing: 0.18px;
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: 0.08px;
   color-scheme: light;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -149,7 +165,7 @@ textarea.input-field {
 }
 
 .premium-surface {
-  box-shadow: 0 12px 32px rgb(20 47 69 / 0.07);
+  box-shadow: 0 12px 32px rgb(20 47 69 / 0.06);
   transition:
     transform 200ms ease,
     box-shadow 200ms ease,
@@ -158,7 +174,7 @@ textarea.input-field {
 
 .premium-surface:hover {
   transform: translateY(-3px);
-  box-shadow: 0 18px 42px rgb(20 47 69 / 0.12);
+  box-shadow: 0 20px 46px rgb(20 47 69 / 0.12);
 }
 
 .welcome-dialog::backdrop {
